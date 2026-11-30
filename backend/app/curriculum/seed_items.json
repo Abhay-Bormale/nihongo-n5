@@ -1,0 +1,4980 @@
+[
+  {
+    "id": "item_wa_ga_1",
+    "lesson_id": "lesson_1_particles_wa_ga",
+    "concept_id": "particle_wa_ga",
+    "primary_error_category": "particle",
+    "question_type": "mcq",
+    "prompt": "私_____エンジニアです。(As for me, I am an engineer.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "は",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "が",
+        "error_category": "particle",
+        "why_wrong": "が marks new subject focus or exclusive choice, whereas は is used to state the known topic."
+      },
+      {
+        "id": "opt_3",
+        "text": "を",
+        "error_category": "particle",
+        "why_wrong": "Hindi/Marathi speakers often mix 'ko' with topic; in Japanese を only marks direct objects of actions."
+      },
+      {
+        "id": "opt_4",
+        "text": "に",
+        "error_category": "particle",
+        "why_wrong": "に marks target/time/location, not topic."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "は marks '私' as the topic of the sentence.",
+    "est_seconds": 30,
+    "template_id": "tpl_wa_topic_intro"
+  },
+  {
+    "id": "item_wa_ga_2",
+    "lesson_id": "lesson_1_particles_wa_ga",
+    "concept_id": "particle_wa_ga",
+    "primary_error_category": "particle",
+    "question_type": "mcq",
+    "prompt": "だれ_____来ましたか。(Who came?)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "が",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "は",
+        "error_category": "particle",
+        "why_wrong": "Question words like だれ can never take the topic marker は; they always take subject marker が."
+      },
+      {
+        "id": "opt_3",
+        "text": "で",
+        "error_category": "particle",
+        "why_wrong": "で marks location of action or tool, not the person performing the action."
+      },
+      {
+        "id": "opt_4",
+        "text": "を",
+        "error_category": "particle",
+        "why_wrong": "来ます is an intransitive verb and cannot take direct object marker を."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "Interrogative question words (who, what, which) acting as subjects must be marked by が.",
+    "est_seconds": 30,
+    "template_id": "tpl_ga_subject_focus"
+  },
+  {
+    "id": "item_o_1",
+    "lesson_id": "lesson_2_particles_o_ni_he_de",
+    "concept_id": "particle_o",
+    "primary_error_category": "particle",
+    "question_type": "mcq",
+    "prompt": "毎朝りんご_____食べます。(I eat an apple every morning.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "を",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "に",
+        "error_category": "particle",
+        "why_wrong": "Hindi/Marathi 'ko/la' leads to using に, but Japanese direct objects of verbs like 食べる require を."
+      },
+      {
+        "id": "opt_3",
+        "text": "で",
+        "error_category": "particle",
+        "why_wrong": "で indicates tool or location of action, not the object consumed."
+      },
+      {
+        "id": "opt_4",
+        "text": "が",
+        "error_category": "particle",
+        "why_wrong": "が marks the subject, but the apple is the direct object receiving the action."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "を marks 'apple' as the direct object of the verb 食べます.",
+    "est_seconds": 30,
+    "template_id": "tpl_o_direct_object"
+  },
+  {
+    "id": "item_o_2",
+    "lesson_id": "lesson_2_particles_o_ni_he_de",
+    "concept_id": "particle_o",
+    "primary_error_category": "particle",
+    "question_type": "mcq",
+    "prompt": "冷たいお茶_____飲みましょう。(Let's drink cold green tea.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "を",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "は",
+        "error_category": "particle",
+        "why_wrong": "は would mark the tea as a broad topic/contrast rather than the specific item being drunk."
+      },
+      {
+        "id": "opt_3",
+        "text": "に",
+        "error_category": "particle",
+        "why_wrong": "Direct object of 飲む takes を, not destination/target particle に."
+      },
+      {
+        "id": "opt_4",
+        "text": "と",
+        "error_category": "particle",
+        "why_wrong": "と means 'and/together with', which does not connect noun to verb."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "お茶 is the direct object of 飲みます, so it takes を.",
+    "est_seconds": 30,
+    "template_id": "tpl_o_drink_verb"
+  },
+  {
+    "id": "item_ni_he_1",
+    "lesson_id": "lesson_2_particles_o_ni_he_de",
+    "concept_id": "particle_ni_he",
+    "primary_error_category": "particle",
+    "question_type": "mcq",
+    "prompt": "明日京都_____行きます。(I will go to Kyoto tomorrow.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "に",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "で",
+        "error_category": "particle",
+        "why_wrong": "Hindi 'me/par' / Marathi 'madhe' causes confusion, but motion destinations use に/へ, not で."
+      },
+      {
+        "id": "opt_3",
+        "text": "を",
+        "error_category": "particle",
+        "why_wrong": "行きます is a movement verb indicating destination, not a transitive verb taking を."
+      },
+      {
+        "id": "opt_4",
+        "text": "から",
+        "error_category": "particle",
+        "why_wrong": "から means starting point (from), but Kyoto is the arrival destination."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "に marks the destination of movement verbs such as 行きます.",
+    "est_seconds": 30,
+    "template_id": "tpl_ni_destination_arrival"
+  },
+  {
+    "id": "item_ni_he_2",
+    "lesson_id": "lesson_2_particles_o_ni_he_de",
+    "concept_id": "particle_ni_he",
+    "primary_error_category": "particle",
+    "question_type": "mcq",
+    "prompt": "毎朝七時_____起きます。(I wake up at 7 o'clock every morning.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "に",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "で",
+        "error_category": "particle",
+        "why_wrong": "で is for location of action/duration, whereas a specific numeric clock time takes に."
+      },
+      {
+        "id": "opt_3",
+        "text": "を",
+        "error_category": "particle",
+        "why_wrong": "Time points are adverbial targets, not direct objects marked with を."
+      },
+      {
+        "id": "opt_4",
+        "text": "へ",
+        "error_category": "particle",
+        "why_wrong": "へ indicates directional movement toward a place, not a specific point in time."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "Specific numeric points in time (七時) require the particle に.",
+    "est_seconds": 30,
+    "template_id": "tpl_ni_specific_time"
+  },
+  {
+    "id": "item_de_1",
+    "lesson_id": "lesson_2_particles_o_ni_he_de",
+    "concept_id": "particle_de",
+    "primary_error_category": "particle",
+    "question_type": "mcq",
+    "prompt": "図書館_____本を読みます。(I read books at the library.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "で",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "に",
+        "error_category": "particle",
+        "why_wrong": "Hindi/Marathi speakers frequently confuse location of action (で) with location of existence (に)."
+      },
+      {
+        "id": "opt_3",
+        "text": "へ",
+        "error_category": "particle",
+        "why_wrong": "へ is for direction toward a destination, not the setting where an activity takes place."
+      },
+      {
+        "id": "opt_4",
+        "text": "を",
+        "error_category": "particle",
+        "why_wrong": "図書館 is the location of action, not the direct object."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "で marks the physical setting where an active event (reading) occurs.",
+    "est_seconds": 30,
+    "template_id": "tpl_de_action_location"
+  },
+  {
+    "id": "item_de_2",
+    "lesson_id": "lesson_2_particles_o_ni_he_de",
+    "concept_id": "particle_de",
+    "primary_error_category": "particle",
+    "question_type": "mcq",
+    "prompt": "電車_____会社へ行きます。(I go to the office by train.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "で",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "に",
+        "error_category": "particle",
+        "why_wrong": "に marks boarding (電車に乗る), but the method/means of transport takes で."
+      },
+      {
+        "id": "opt_3",
+        "text": "を",
+        "error_category": "particle",
+        "why_wrong": "Means of transport is not a direct object of 行きます."
+      },
+      {
+        "id": "opt_4",
+        "text": "と",
+        "error_category": "particle",
+        "why_wrong": "と means 'together with a companion', not an inanimate means of transport."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "で marks the vehicle or means of transportation used.",
+    "est_seconds": 30,
+    "template_id": "tpl_de_means_transport"
+  },
+  {
+    "id": "item_te_form_1",
+    "lesson_id": "lesson_6_te_form_requests",
+    "concept_id": "verb_te_form",
+    "primary_error_category": "verb_conjugation",
+    "question_type": "mcq",
+    "prompt": "「行く」(to go) のて形は何ですか。(What is the te-form of iku?)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "いって",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "いきて",
+        "error_category": "verb_conjugation",
+        "why_wrong": "Although く normally conjugates to いて, 行く is an irregular exception and becomes 行って."
+      },
+      {
+        "id": "opt_3",
+        "text": "いんで",
+        "error_category": "verb_conjugation",
+        "why_wrong": "〜んで is the conjugation rule for む, ぶ, ぬ, not for く."
+      },
+      {
+        "id": "opt_4",
+        "text": "いたて",
+        "error_category": "verb_conjugation",
+        "why_wrong": "いたて is not a valid Japanese verb conjugation."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "行く is an exception among group 1 verbs: its te-form is 行って (itte).",
+    "est_seconds": 30,
+    "template_id": "tpl_te_godan_iku"
+  },
+  {
+    "id": "item_te_form_2",
+    "lesson_id": "lesson_6_te_form_requests",
+    "concept_id": "verb_te_form",
+    "primary_error_category": "verb_conjugation",
+    "question_type": "mcq",
+    "prompt": "「読む」(to read) のて形は何ですか。(What is the te-form of yomu?)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "よんで",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "よみて",
+        "error_category": "verb_conjugation",
+        "why_wrong": "Overgeneralizing stem + て is incorrect; む verbs undergo euphonic shift to んで."
+      },
+      {
+        "id": "opt_3",
+        "text": "よって",
+        "error_category": "verb_conjugation",
+        "why_wrong": "〜って is the ending for う, つ, る verbs, not む."
+      },
+      {
+        "id": "opt_4",
+        "text": "よいて",
+        "error_category": "verb_conjugation",
+        "why_wrong": "〜いて is the ending for く verbs, not む."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "Group 1 verbs ending in む (読む) change to んで (読んで).",
+    "est_seconds": 30,
+    "template_id": "tpl_te_godan_yomu"
+  },
+  {
+    "id": "item_te_kudasai_1",
+    "lesson_id": "lesson_6_te_form_requests",
+    "concept_id": "pattern_te_kudasai",
+    "primary_error_category": "verb_conjugation",
+    "question_type": "mcq",
+    "prompt": "CDを_____ください。(Please listen to the CD. Verb: 聞く)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "きいて",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "きく",
+        "error_category": "verb_conjugation",
+        "why_wrong": "Dictionary form cannot attach directly to ください; te-form is required."
+      },
+      {
+        "id": "opt_3",
+        "text": "ききて",
+        "error_category": "verb_conjugation",
+        "why_wrong": "Group 1 verbs ending in く change to いて (聞いて), not きて."
+      },
+      {
+        "id": "opt_4",
+        "text": "ききます",
+        "error_category": "politeness",
+        "why_wrong": "Polite ます form cannot attach to ください."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "The polite request pattern takes verb in te-form + ください: 聞いてください.",
+    "est_seconds": 30,
+    "template_id": "tpl_tekudasai_listen"
+  },
+  {
+    "id": "item_te_kudasai_2",
+    "lesson_id": "lesson_6_te_form_requests",
+    "concept_id": "pattern_te_kudasai",
+    "primary_error_category": "verb_conjugation",
+    "question_type": "mcq",
+    "prompt": "ここに名前を_____ください。(Please write your name here. Verb: 書く)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "かいて",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "かく",
+        "error_category": "verb_conjugation",
+        "why_wrong": "Must use the te-form (書いて) before ください, not plain dictionary form."
+      },
+      {
+        "id": "opt_3",
+        "text": "かきて",
+        "error_category": "verb_conjugation",
+        "why_wrong": "Regular く changes to いて, giving 書いて (kaite)."
+      },
+      {
+        "id": "opt_4",
+        "text": "かちて",
+        "error_category": "verb_conjugation",
+        "why_wrong": "かちて is a non-existent conjugation."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "書く becomes 書いて in te-form to make the polite request 書いてください.",
+    "est_seconds": 30,
+    "template_id": "tpl_tekudasai_write"
+  },
+  {
+    "id": "item_demonstratives_1",
+    "lesson_id": "lesson_11_demonstratives",
+    "concept_id": "demonstratives",
+    "primary_error_category": "word_order",
+    "question_type": "mcq",
+    "prompt": "_____本はおもしろいです。(This book is interesting.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "この",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "これ",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is この. この directly modifies 本."
+      },
+      {
+        "id": "opt_3",
+        "text": "ここ",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is この. この directly modifies 本."
+      },
+      {
+        "id": "opt_4",
+        "text": "どこ",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is この. この directly modifies 本."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "この directly modifies 本.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_demonstratives_1"
+  },
+  {
+    "id": "item_demonstratives_2",
+    "lesson_id": "lesson_11_demonstratives",
+    "concept_id": "demonstratives",
+    "primary_error_category": "word_order",
+    "question_type": "mcq",
+    "prompt": "_____は私のかさです。(That over there is my umbrella.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "どの",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is あれ. あれ stands alone for an object away from both speakers."
+      },
+      {
+        "id": "opt_2",
+        "text": "あれ",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "あの",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is あれ. あれ stands alone for an object away from both speakers."
+      },
+      {
+        "id": "opt_4",
+        "text": "あそこ",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is あれ. あれ stands alone for an object away from both speakers."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "あれ stands alone for an object away from both speakers.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_demonstratives_2"
+  },
+  {
+    "id": "item_demonstratives_3",
+    "lesson_id": "lesson_11_demonstratives",
+    "concept_id": "demonstratives",
+    "primary_error_category": "word_order",
+    "question_type": "mcq",
+    "prompt": "えきは_____ですか。(Where is the station?)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "どの",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is どこ. どこ asks about a place."
+      },
+      {
+        "id": "opt_2",
+        "text": "だれ",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is どこ. どこ asks about a place."
+      },
+      {
+        "id": "opt_3",
+        "text": "どこ",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "どれ",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is どこ. どこ asks about a place."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "どこ asks about a place.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_demonstratives_3"
+  },
+  {
+    "id": "item_question_words_1",
+    "lesson_id": "lesson_12_question_words",
+    "concept_id": "question_words",
+    "primary_error_category": "word_order",
+    "question_type": "mcq",
+    "prompt": "_____が先生ですか。(Who is the teacher?)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "どこ",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is だれ. だれ asks for the identity of a person."
+      },
+      {
+        "id": "opt_2",
+        "text": "いつ",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is だれ. だれ asks for the identity of a person."
+      },
+      {
+        "id": "opt_3",
+        "text": "いくら",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is だれ. だれ asks for the identity of a person."
+      },
+      {
+        "id": "opt_4",
+        "text": "だれ",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "だれ asks for the identity of a person.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_question_words_1"
+  },
+  {
+    "id": "item_question_words_2",
+    "lesson_id": "lesson_12_question_words",
+    "concept_id": "question_words",
+    "primary_error_category": "word_order",
+    "question_type": "mcq",
+    "prompt": "_____日本へ行きますか。(When will you go to Japan?)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "いくつ",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is いつ. いつ asks when an event will happen."
+      },
+      {
+        "id": "opt_2",
+        "text": "いつ",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "だれ",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is いつ. いつ asks when an event will happen."
+      },
+      {
+        "id": "opt_4",
+        "text": "どれ",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is いつ. いつ asks when an event will happen."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "いつ asks when an event will happen.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_question_words_2"
+  },
+  {
+    "id": "item_question_words_3",
+    "lesson_id": "lesson_12_question_words",
+    "concept_id": "question_words",
+    "primary_error_category": "word_order",
+    "question_type": "mcq",
+    "prompt": "冷蔵庫には_____ありません。(There is nothing in the fridge.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "どれか",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is 何も. 何も paired with a negative predicate means nothing."
+      },
+      {
+        "id": "opt_2",
+        "text": "何を",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is 何も. 何も paired with a negative predicate means nothing."
+      },
+      {
+        "id": "opt_3",
+        "text": "何も",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "何か",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is 何も. 何も paired with a negative predicate means nothing."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "何も paired with a negative predicate means nothing.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_question_words_3"
+  },
+  {
+    "id": "item_location_words_1",
+    "lesson_id": "lesson_13_location_words",
+    "concept_id": "location_words",
+    "primary_error_category": "particle",
+    "question_type": "mcq",
+    "prompt": "箱_____中にりんごがあります。",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "を",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is の. 箱の中 means inside the box."
+      },
+      {
+        "id": "opt_2",
+        "text": "で",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is の. 箱の中 means inside the box."
+      },
+      {
+        "id": "opt_3",
+        "text": "へ",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is の. 箱の中 means inside the box."
+      },
+      {
+        "id": "opt_4",
+        "text": "の",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "箱の中 means inside the box.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_location_words_1"
+  },
+  {
+    "id": "item_location_words_2",
+    "lesson_id": "lesson_13_location_words",
+    "concept_id": "location_words",
+    "primary_error_category": "particle",
+    "question_type": "mcq",
+    "prompt": "机の上_____本があります。",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "に",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "を",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is に. に marks the location where the book exists."
+      },
+      {
+        "id": "opt_3",
+        "text": "で",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is に. に marks the location where the book exists."
+      },
+      {
+        "id": "opt_4",
+        "text": "と",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is に. に marks the location where the book exists."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "に marks the location where the book exists.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_location_words_2"
+  },
+  {
+    "id": "item_location_words_3",
+    "lesson_id": "lesson_13_location_words",
+    "concept_id": "location_words",
+    "primary_error_category": "particle",
+    "question_type": "mcq",
+    "prompt": "銀行は駅の_____です。(The bank is next to the station.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "中",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is 隣. 隣 means next to."
+      },
+      {
+        "id": "opt_2",
+        "text": "後ろ",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is 隣. 隣 means next to."
+      },
+      {
+        "id": "opt_3",
+        "text": "隣",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "下",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is 隣. 隣 means next to."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "隣 means next to.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_location_words_3"
+  },
+  {
+    "id": "item_time_frequency_1",
+    "lesson_id": "lesson_14_time_frequency",
+    "concept_id": "time_frequency",
+    "primary_error_category": "particle",
+    "question_type": "mcq",
+    "prompt": "午後三時_____会います。(We will meet at exactly 3 p.m.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "を",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is に. に marks a specific time."
+      },
+      {
+        "id": "opt_2",
+        "text": "へ",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is に. に marks a specific time."
+      },
+      {
+        "id": "opt_3",
+        "text": "で",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is に. に marks a specific time."
+      },
+      {
+        "id": "opt_4",
+        "text": "に",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "に marks a specific time.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_time_frequency_1"
+  },
+  {
+    "id": "item_time_frequency_2",
+    "lesson_id": "lesson_14_time_frequency",
+    "concept_id": "time_frequency",
+    "primary_error_category": "particle",
+    "question_type": "mcq",
+    "prompt": "九時_____寝ます。(I go to bed around nine.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "ごろ",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "ぐらいの",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is ごろ. ごろ means around when attached to a clock time."
+      },
+      {
+        "id": "opt_3",
+        "text": "までにの",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is ごろ. ごろ means around when attached to a clock time."
+      },
+      {
+        "id": "opt_4",
+        "text": "ずつ",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is ごろ. ごろ means around when attached to a clock time."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "ごろ means around when attached to a clock time.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_time_frequency_2"
+  },
+  {
+    "id": "item_time_frequency_3",
+    "lesson_id": "lesson_14_time_frequency",
+    "concept_id": "time_frequency",
+    "primary_error_category": "particle",
+    "question_type": "mcq",
+    "prompt": "日本語を毎日二時間_____。(I study Japanese for two hours every day.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "であります",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is 勉強します. 二時間 expresses duration directly before the action."
+      },
+      {
+        "id": "opt_2",
+        "text": "勉強します",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "に勉強します",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is 勉強します. 二時間 expresses duration directly before the action."
+      },
+      {
+        "id": "opt_4",
+        "text": "へ勉強します",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is 勉強します. 二時間 expresses duration directly before the action."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "二時間 expresses duration directly before the action.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_time_frequency_3"
+  },
+  {
+    "id": "item_quantifiers_1",
+    "lesson_id": "lesson_15_quantifiers",
+    "concept_id": "quantifiers",
+    "primary_error_category": "quantities",
+    "question_type": "mcq",
+    "prompt": "切符を二_____買いました。(I bought two tickets.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "人",
+        "error_category": "quantities",
+        "why_wrong": "The correct choice is 枚. 枚 counts flat items such as tickets."
+      },
+      {
+        "id": "opt_2",
+        "text": "匹",
+        "error_category": "quantities",
+        "why_wrong": "The correct choice is 枚. 枚 counts flat items such as tickets."
+      },
+      {
+        "id": "opt_3",
+        "text": "歳",
+        "error_category": "quantities",
+        "why_wrong": "The correct choice is 枚. 枚 counts flat items such as tickets."
+      },
+      {
+        "id": "opt_4",
+        "text": "枚",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "枚 counts flat items such as tickets.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_quantifiers_1"
+  },
+  {
+    "id": "item_quantifiers_2",
+    "lesson_id": "lesson_15_quantifiers",
+    "concept_id": "quantifiers",
+    "primary_error_category": "quantities",
+    "question_type": "mcq",
+    "prompt": "教室に学生が三_____います。",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "人",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "枚",
+        "error_category": "quantities",
+        "why_wrong": "The correct choice is 人. 人 is the counter for people."
+      },
+      {
+        "id": "opt_3",
+        "text": "本",
+        "error_category": "quantities",
+        "why_wrong": "The correct choice is 人. 人 is the counter for people."
+      },
+      {
+        "id": "opt_4",
+        "text": "匹",
+        "error_category": "quantities",
+        "why_wrong": "The correct choice is 人. 人 is the counter for people."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "人 is the counter for people.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_quantifiers_2"
+  },
+  {
+    "id": "item_quantifiers_3",
+    "lesson_id": "lesson_15_quantifiers",
+    "concept_id": "quantifiers",
+    "primary_error_category": "quantities",
+    "question_type": "mcq",
+    "prompt": "このシャツは_____ですか。(How much is this shirt?)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "いつ",
+        "error_category": "quantities",
+        "why_wrong": "The correct choice is いくら. いくら is the question word for price."
+      },
+      {
+        "id": "opt_2",
+        "text": "いくら",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "いくつ",
+        "error_category": "quantities",
+        "why_wrong": "The correct choice is いくら. いくら is the question word for price."
+      },
+      {
+        "id": "opt_4",
+        "text": "だれ",
+        "error_category": "quantities",
+        "why_wrong": "The correct choice is いくら. いくら is the question word for price."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "いくら is the question word for price.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_quantifiers_3"
+  },
+  {
+    "id": "item_choice_preference_1",
+    "lesson_id": "lesson_16_choice_preference",
+    "concept_id": "choice_preference",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "新しいかばん_____ほしいです。",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "で",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is が. が marks the thing you want before ほしいです."
+      },
+      {
+        "id": "opt_2",
+        "text": "へ",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is が. が marks the thing you want before ほしいです."
+      },
+      {
+        "id": "opt_3",
+        "text": "が",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "を",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is が. が marks the thing you want before ほしいです."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "が marks the thing you want before ほしいです.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_choice_preference_1"
+  },
+  {
+    "id": "item_choice_preference_2",
+    "lesson_id": "lesson_16_choice_preference",
+    "concept_id": "choice_preference",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "メニューを見て、うどん_____します。",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "に",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "が",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is に. Nにします states a choice."
+      },
+      {
+        "id": "opt_3",
+        "text": "で",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is に. Nにします states a choice."
+      },
+      {
+        "id": "opt_4",
+        "text": "から",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is に. Nにします states a choice."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "Nにします states a choice.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_choice_preference_2"
+  },
+  {
+    "id": "item_choice_preference_3",
+    "lesson_id": "lesson_16_choice_preference",
+    "concept_id": "choice_preference",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "「何をしたいですか。」「泳ぎ_____です。」",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "ます",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is たい. Swapping ます for たい in 泳ぎます expresses wanting to swim."
+      },
+      {
+        "id": "opt_2",
+        "text": "たい",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "ほしい",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is たい. Swapping ます for たい in 泳ぎます expresses wanting to swim."
+      },
+      {
+        "id": "opt_4",
+        "text": "好き",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is たい. Swapping ます for たい in 泳ぎます expresses wanting to swim."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "Swapping ます for たい in 泳ぎます expresses wanting to swim.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_choice_preference_3"
+  },
+  {
+    "id": "item_plain_forms_1",
+    "lesson_id": "lesson_17_plain_forms",
+    "concept_id": "plain_forms",
+    "primary_error_category": "verb_conjugation",
+    "question_type": "mcq",
+    "prompt": "「書く」の plain nonpast negative is _____.",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "書かなく",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is 書かない. 書く changes く to か before ない."
+      },
+      {
+        "id": "opt_2",
+        "text": "書かないた",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is 書かない. 書く changes く to か before ない."
+      },
+      {
+        "id": "opt_3",
+        "text": "書かない",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "書きない",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is 書かない. 書く changes く to か before ない."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "書く changes く to か before ない.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_plain_forms_1"
+  },
+  {
+    "id": "item_plain_forms_2",
+    "lesson_id": "lesson_17_plain_forms",
+    "concept_id": "plain_forms",
+    "primary_error_category": "verb_conjugation",
+    "question_type": "mcq",
+    "prompt": "昨日は何も_____。(I ate nothing yesterday. Use plain past negative.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "食べない",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is 食べなかった. 食べなかった is the plain past negative."
+      },
+      {
+        "id": "opt_2",
+        "text": "食べた",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is 食べなかった. 食べなかった is the plain past negative."
+      },
+      {
+        "id": "opt_3",
+        "text": "食べなく",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is 食べなかった. 食べなかった is the plain past negative."
+      },
+      {
+        "id": "opt_4",
+        "text": "食べなかった",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "食べなかった is the plain past negative.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_plain_forms_2"
+  },
+  {
+    "id": "item_plain_forms_3",
+    "lesson_id": "lesson_17_plain_forms",
+    "concept_id": "plain_forms",
+    "primary_error_category": "verb_conjugation",
+    "question_type": "mcq",
+    "prompt": "「学生です」の plain nonpast affirmative is _____.",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "学生じゃない",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is 学生だ. だ is the plain affirmative copula."
+      },
+      {
+        "id": "opt_2",
+        "text": "学生だ",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "学生だった",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is 学生だ. だ is the plain affirmative copula."
+      },
+      {
+        "id": "opt_4",
+        "text": "学生では",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is 学生だ. だ is the plain affirmative copula."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "だ is the plain affirmative copula.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_plain_forms_3"
+  },
+  {
+    "id": "item_ta_form_1",
+    "lesson_id": "lesson_18_ta_form",
+    "concept_id": "ta_form",
+    "primary_error_category": "verb_conjugation",
+    "question_type": "mcq",
+    "prompt": "「読む」の plain affirmative past is _____.",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "読みた",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is 読んだ. 読む uses 読んで in the て-form and therefore 読んだ in the past."
+      },
+      {
+        "id": "opt_2",
+        "text": "読んで",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is 読んだ. 読む uses 読んで in the て-form and therefore 読んだ in the past."
+      },
+      {
+        "id": "opt_3",
+        "text": "読んだ",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "読んた",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is 読んだ. 読む uses 読んで in the て-form and therefore 読んだ in the past."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "読む uses 読んで in the て-form and therefore 読んだ in the past.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_ta_form_1"
+  },
+  {
+    "id": "item_ta_form_2",
+    "lesson_id": "lesson_18_ta_form",
+    "concept_id": "ta_form",
+    "primary_error_category": "verb_conjugation",
+    "question_type": "mcq",
+    "prompt": "昨日、図書館へ_____。(Yesterday I went to the library. Use plain past.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "行いた",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is 行った. 行く has the exceptional past form 行った."
+      },
+      {
+        "id": "opt_2",
+        "text": "行って",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is 行った. 行く has the exceptional past form 行った."
+      },
+      {
+        "id": "opt_3",
+        "text": "行く",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is 行った. 行く has the exceptional past form 行った."
+      },
+      {
+        "id": "opt_4",
+        "text": "行った",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "行く has the exceptional past form 行った.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_ta_form_2"
+  },
+  {
+    "id": "item_ta_form_3",
+    "lesson_id": "lesson_18_ta_form",
+    "concept_id": "ta_form",
+    "primary_error_category": "verb_conjugation",
+    "question_type": "mcq",
+    "prompt": "「する」の plain affirmative past is _____.",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "した",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "すった",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is した. する has the irregular past form した."
+      },
+      {
+        "id": "opt_3",
+        "text": "して",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is した. する has the irregular past form した."
+      },
+      {
+        "id": "opt_4",
+        "text": "するた",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is した. する has the irregular past form した."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "する has the irregular past form した.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_ta_form_3"
+  },
+  {
+    "id": "item_permission_rules_1",
+    "lesson_id": "lesson_19_permission_rules",
+    "concept_id": "permission_rules",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "ここに座って_____ですか。(May I sit here?)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "からいい",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is もいい. て form plus もいいですか asks permission."
+      },
+      {
+        "id": "opt_2",
+        "text": "までいい",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is もいい. て form plus もいいですか asks permission."
+      },
+      {
+        "id": "opt_3",
+        "text": "もいい",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "はいけない",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is もいい. て form plus もいいですか asks permission."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "て form plus もいいですか asks permission.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_permission_rules_1"
+  },
+  {
+    "id": "item_permission_rules_2",
+    "lesson_id": "lesson_19_permission_rules",
+    "concept_id": "permission_rules",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "図書館で大きな声で話して_____。(You must not speak loudly in the library.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "もいいです",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is はいけません. てはいけません expresses prohibition."
+      },
+      {
+        "id": "opt_2",
+        "text": "ください",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is はいけません. てはいけません expresses prohibition."
+      },
+      {
+        "id": "opt_3",
+        "text": "から来ます",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is はいけません. てはいけません expresses prohibition."
+      },
+      {
+        "id": "opt_4",
+        "text": "はいけません",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "てはいけません expresses prohibition.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_permission_rules_2"
+  },
+  {
+    "id": "item_permission_rules_3",
+    "lesson_id": "lesson_19_permission_rules",
+    "concept_id": "permission_rules",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "今日は学校へ行かなくて_____。(You don't have to go to school today.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "もいいです",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "はいけません",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is もいいです. なくてもいいです expresses lack of obligation."
+      },
+      {
+        "id": "opt_3",
+        "text": "ください",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is もいいです. なくてもいいです expresses lack of obligation."
+      },
+      {
+        "id": "opt_4",
+        "text": "からです",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is もいいです. なくてもいいです expresses lack of obligation."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "なくてもいいです expresses lack of obligation.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_permission_rules_3"
+  },
+  {
+    "id": "item_actions_in_order_1",
+    "lesson_id": "lesson_20_actions_in_order",
+    "concept_id": "actions_in_order",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "手を洗って_____、ごはんを食べます。(I eat after washing my hands.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "しか",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is から. てから explicitly places the second action after the first."
+      },
+      {
+        "id": "opt_2",
+        "text": "から",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "まで",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is から. てから explicitly places the second action after the first."
+      },
+      {
+        "id": "opt_4",
+        "text": "より",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is から. てから explicitly places the second action after the first."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "てから explicitly places the second action after the first.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_actions_in_order_1"
+  },
+  {
+    "id": "item_actions_in_order_2",
+    "lesson_id": "lesson_20_actions_in_order",
+    "concept_id": "actions_in_order",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "日曜日は映画を見_____、本を読んだりします。",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "てから",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is たり. Use the past form 見た plus り to list an example activity."
+      },
+      {
+        "id": "opt_2",
+        "text": "たまで",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is たり. Use the past form 見た plus り to list an example activity."
+      },
+      {
+        "id": "opt_3",
+        "text": "ては",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is たり. Use the past form 見た plus り to list an example activity."
+      },
+      {
+        "id": "opt_4",
+        "text": "たり",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "Use the past form 見た plus り to list an example activity.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_actions_in_order_2"
+  },
+  {
+    "id": "item_actions_in_order_3",
+    "lesson_id": "lesson_20_actions_in_order",
+    "concept_id": "actions_in_order",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "朝起きて、シャワーを_____。(I got up and took a shower.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "浴びました",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "浴びます",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 浴びました. The final past verb sets the tense for this sequence."
+      },
+      {
+        "id": "opt_3",
+        "text": "浴びる",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 浴びました. The final past verb sets the tense for this sequence."
+      },
+      {
+        "id": "opt_4",
+        "text": "浴びたいです",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 浴びました. The final past verb sets the tense for this sequence."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "The final past verb sets the tense for this sequence.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_actions_in_order_3"
+  },
+  {
+    "id": "item_invitations_offers_1",
+    "lesson_id": "lesson_21_invitations_offers",
+    "concept_id": "invitations_offers",
+    "primary_error_category": "politeness",
+    "question_type": "mcq",
+    "prompt": "いっしょに昼ごはんを食べ_____。(Would you like to eat lunch together? Use the negative invitation form.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "ませんでした",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ませんか. The polite negative plus か is a conventional invitation."
+      },
+      {
+        "id": "opt_2",
+        "text": "ませんか",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "ません",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ませんか. The polite negative plus か is a conventional invitation."
+      },
+      {
+        "id": "opt_4",
+        "text": "ました",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ませんか. The polite negative plus か is a conventional invitation."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "The polite negative plus か is a conventional invitation.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_invitations_offers_1"
+  },
+  {
+    "id": "item_invitations_offers_2",
+    "lesson_id": "lesson_21_invitations_offers",
+    "concept_id": "invitations_offers",
+    "primary_error_category": "politeness",
+    "question_type": "mcq",
+    "prompt": "では、始め_____。(All right, let's begin.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "ました",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ましょう. ましょう makes a suggestion to do something together."
+      },
+      {
+        "id": "opt_2",
+        "text": "ましょうでした",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ましょう. ましょう makes a suggestion to do something together."
+      },
+      {
+        "id": "opt_3",
+        "text": "ましょう",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "ません",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ましょう. ましょう makes a suggestion to do something together."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "ましょう makes a suggestion to do something together.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_invitations_offers_2"
+  },
+  {
+    "id": "item_invitations_offers_3",
+    "lesson_id": "lesson_21_invitations_offers",
+    "concept_id": "invitations_offers",
+    "primary_error_category": "politeness",
+    "question_type": "mcq",
+    "prompt": "「重いですね。持ち_____。」(It looks heavy. Shall I carry it?)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "ましょうか",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "ませんでした",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ましょうか. ましょうか offers to perform the action."
+      },
+      {
+        "id": "opt_3",
+        "text": "ますでした",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ましょうか. ましょうか offers to perform the action."
+      },
+      {
+        "id": "opt_4",
+        "text": "たですか",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ましょうか. ましょうか offers to perform the action."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "ましょうか offers to perform the action.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_invitations_offers_3"
+  },
+  {
+    "id": "item_purpose_movement_1",
+    "lesson_id": "lesson_22_purpose_movement",
+    "concept_id": "purpose_movement",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "公園へ写真を_____に行きます。",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "撮った",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 撮り. 撮り is the stem of 撮ります."
+      },
+      {
+        "id": "opt_2",
+        "text": "撮り",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "撮る",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 撮り. 撮り is the stem of 撮ります."
+      },
+      {
+        "id": "opt_4",
+        "text": "撮って",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 撮り. 撮り is the stem of 撮ります."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "撮り is the stem of 撮ります.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_purpose_movement_1"
+  },
+  {
+    "id": "item_purpose_movement_2",
+    "lesson_id": "lesson_22_purpose_movement",
+    "concept_id": "purpose_movement",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "図書館へ本を借り_____行きます。(I will go to the library to borrow a book.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "を",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is に. に after the verb stem indicates the purpose of the trip."
+      },
+      {
+        "id": "opt_2",
+        "text": "と",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is に. に after the verb stem indicates the purpose of the trip."
+      },
+      {
+        "id": "opt_3",
+        "text": "に",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "で",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is に. に after the verb stem indicates the purpose of the trip."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "に after the verb stem indicates the purpose of the trip.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_purpose_movement_2"
+  },
+  {
+    "id": "item_purpose_movement_3",
+    "lesson_id": "lesson_22_purpose_movement",
+    "concept_id": "purpose_movement",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "友だちに_____に駅へ行きます。(I will go to the station to meet my friend.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "会う",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 会い. 会い is the stem before the purpose marker に."
+      },
+      {
+        "id": "opt_2",
+        "text": "会って",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 会い. 会い is the stem before the purpose marker に."
+      },
+      {
+        "id": "opt_3",
+        "text": "会った",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 会い. 会い is the stem before the purpose marker に."
+      },
+      {
+        "id": "opt_4",
+        "text": "会い",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "会い is the stem before the purpose marker に.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_purpose_movement_3"
+  },
+  {
+    "id": "item_ability_experience_1",
+    "lesson_id": "lesson_23_ability_experience",
+    "concept_id": "ability_experience",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "ここで泳ぐことが_____。(You can swim here.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "します",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is できます. Dictionary form plus ことができます expresses possibility."
+      },
+      {
+        "id": "opt_2",
+        "text": "できます",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "います",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is できます. Dictionary form plus ことができます expresses possibility."
+      },
+      {
+        "id": "opt_4",
+        "text": "です",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is できます. Dictionary form plus ことができます expresses possibility."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "Dictionary form plus ことができます expresses possibility.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_ability_experience_1"
+  },
+  {
+    "id": "item_ability_experience_2",
+    "lesson_id": "lesson_23_ability_experience",
+    "concept_id": "ability_experience",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "寿司を_____ことがあります。(I have eaten sushi before.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "食べます",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 食べた. The past plain form 食べた comes before ことがあります to express experience."
+      },
+      {
+        "id": "opt_2",
+        "text": "食べな",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 食べた. The past plain form 食べた comes before ことがあります to express experience."
+      },
+      {
+        "id": "opt_3",
+        "text": "食べた",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "食べて",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 食べた. The past plain form 食べた comes before ことがあります to express experience."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "The past plain form 食べた comes before ことがあります to express experience.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_ability_experience_2"
+  },
+  {
+    "id": "item_ability_experience_3",
+    "lesson_id": "lesson_23_ability_experience",
+    "concept_id": "ability_experience",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "妹は自転車に_____ことができます。(My sister can ride a bicycle.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "乗って",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 乗る. The dictionary form 乗る is used before ことができます."
+      },
+      {
+        "id": "opt_2",
+        "text": "乗った",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 乗る. The dictionary form 乗る is used before ことができます."
+      },
+      {
+        "id": "opt_3",
+        "text": "乗れ",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 乗る. The dictionary form 乗る is used before ことができます."
+      },
+      {
+        "id": "opt_4",
+        "text": "乗る",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "The dictionary form 乗る is used before ことができます.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_ability_experience_3"
+  },
+  {
+    "id": "item_noun_modifiers_1",
+    "lesson_id": "lesson_24_noun_modifiers",
+    "concept_id": "noun_modifiers",
+    "primary_error_category": "word_order",
+    "question_type": "mcq",
+    "prompt": "昨日_____映画はおもしろかったです。(The movie I watched yesterday was interesting.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "見た",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "見ました",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is 見た. The plain past clause 昨日見た directly modifies 映画."
+      },
+      {
+        "id": "opt_3",
+        "text": "見て",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is 見た. The plain past clause 昨日見た directly modifies 映画."
+      },
+      {
+        "id": "opt_4",
+        "text": "見たの",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is 見た. The plain past clause 昨日見た directly modifies 映画."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "The plain past clause 昨日見た directly modifies 映画.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_noun_modifiers_1"
+  },
+  {
+    "id": "item_noun_modifiers_2",
+    "lesson_id": "lesson_24_noun_modifiers",
+    "concept_id": "noun_modifiers",
+    "primary_error_category": "word_order",
+    "question_type": "mcq",
+    "prompt": "あそこに静か_____部屋があります。",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "に",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is な. 静か is a な-adjective, so use な directly before a noun."
+      },
+      {
+        "id": "opt_2",
+        "text": "く",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is な. 静か is a な-adjective, so use な directly before a noun."
+      },
+      {
+        "id": "opt_3",
+        "text": "な",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "の",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is な. 静か is a な-adjective, so use な directly before a noun."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "静か is a な-adjective, so use な directly before a noun.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_noun_modifiers_2"
+  },
+  {
+    "id": "item_noun_modifiers_3",
+    "lesson_id": "lesson_24_noun_modifiers",
+    "concept_id": "noun_modifiers",
+    "primary_error_category": "word_order",
+    "question_type": "mcq",
+    "prompt": "これは母_____かばんです。(This is my mother's bag.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "を",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is の. の joins the possessor 母 to かばん."
+      },
+      {
+        "id": "opt_2",
+        "text": "に",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is の. の joins the possessor 母 to かばん."
+      },
+      {
+        "id": "opt_3",
+        "text": "が",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is の. の joins the possessor 母 to かばん."
+      },
+      {
+        "id": "opt_4",
+        "text": "の",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "の joins the possessor 母 to かばん.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_noun_modifiers_3"
+  },
+  {
+    "id": "item_time_clauses_1",
+    "lesson_id": "lesson_25_time_clauses",
+    "concept_id": "time_clauses",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "朝ごはんを_____前に、水を飲みます。",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "食べる",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "食べた",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 食べる. The dictionary form goes before 前に."
+      },
+      {
+        "id": "opt_3",
+        "text": "食べて",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 食べる. The dictionary form goes before 前に."
+      },
+      {
+        "id": "opt_4",
+        "text": "食べます",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 食べる. The dictionary form goes before 前に."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "The dictionary form goes before 前に.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_time_clauses_1"
+  },
+  {
+    "id": "item_time_clauses_2",
+    "lesson_id": "lesson_25_time_clauses",
+    "concept_id": "time_clauses",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "仕事が_____後で、電話します。",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "終わります",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 終わった. Use the plain past before 後で."
+      },
+      {
+        "id": "opt_2",
+        "text": "終わった",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "終わる",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 終わった. Use the plain past before 後で."
+      },
+      {
+        "id": "opt_4",
+        "text": "終わって",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 終わった. Use the plain past before 後で."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "Use the plain past before 後で.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_time_clauses_2"
+  },
+  {
+    "id": "item_time_clauses_3",
+    "lesson_id": "lesson_25_time_clauses",
+    "concept_id": "time_clauses",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "子ども_____とき、よく海で泳ぎました。",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "な",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is の. A noun takes の before とき."
+      },
+      {
+        "id": "opt_2",
+        "text": "に",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is の. A noun takes の before とき."
+      },
+      {
+        "id": "opt_3",
+        "text": "を",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is の. A noun takes の before とき."
+      },
+      {
+        "id": "opt_4",
+        "text": "の",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "A noun takes の before とき.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_time_clauses_3"
+  },
+  {
+    "id": "item_quoting_1",
+    "lesson_id": "lesson_26_quoting",
+    "concept_id": "quoting",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "あしたは雨だ_____思います。",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "と",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "に",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is と. と marks the content of a thought."
+      },
+      {
+        "id": "opt_3",
+        "text": "を",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is と. と marks the content of a thought."
+      },
+      {
+        "id": "opt_4",
+        "text": "で",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is と. と marks the content of a thought."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "と marks the content of a thought.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_quoting_1"
+  },
+  {
+    "id": "item_quoting_2",
+    "lesson_id": "lesson_26_quoting",
+    "concept_id": "quoting",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "「おはようございます」_____言いました。",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "へ",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is と. と marks the directly quoted words."
+      },
+      {
+        "id": "opt_2",
+        "text": "と",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "が",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is と. と marks the directly quoted words."
+      },
+      {
+        "id": "opt_4",
+        "text": "で",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is と. と marks the directly quoted words."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "と marks the directly quoted words.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_quoting_2"
+  },
+  {
+    "id": "item_quoting_3",
+    "lesson_id": "lesson_26_quoting",
+    "concept_id": "quoting",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "この店は便利_____と思います。",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "に",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is だ. The affirmative plain predicate for a な-adjective ends in だ before と."
+      },
+      {
+        "id": "opt_2",
+        "text": "く",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is だ. The affirmative plain predicate for a な-adjective ends in だ before と."
+      },
+      {
+        "id": "opt_3",
+        "text": "だ",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "な",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is だ. The affirmative plain predicate for a な-adjective ends in だ before と."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "The affirmative plain predicate for a な-adjective ends in だ before と.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_quoting_3"
+  },
+  {
+    "id": "item_giving_receiving_1",
+    "lesson_id": "lesson_27_giving_receiving",
+    "concept_id": "giving_receiving",
+    "primary_error_category": "word_order",
+    "question_type": "mcq",
+    "prompt": "私は先生から本を_____。(I received a book from my teacher.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "もらいました",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "あげました",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is もらいました. もらう takes the recipient as subject and the giver can take から."
+      },
+      {
+        "id": "opt_3",
+        "text": "くれました",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is もらいました. もらう takes the recipient as subject and the giver can take から."
+      },
+      {
+        "id": "opt_4",
+        "text": "送りました",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is もらいました. もらう takes the recipient as subject and the giver can take から."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "もらう takes the recipient as subject and the giver can take から.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_giving_receiving_1"
+  },
+  {
+    "id": "item_giving_receiving_2",
+    "lesson_id": "lesson_27_giving_receiving",
+    "concept_id": "giving_receiving",
+    "primary_error_category": "word_order",
+    "question_type": "mcq",
+    "prompt": "友だちが私に日本のお菓子を_____。(My friend gave me Japanese sweets.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "買いませんでした",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is くれました. くれる describes giving toward the speaker."
+      },
+      {
+        "id": "opt_2",
+        "text": "くれました",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "あげました",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is くれました. くれる describes giving toward the speaker."
+      },
+      {
+        "id": "opt_4",
+        "text": "もらいました",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is くれました. くれる describes giving toward the speaker."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "くれる describes giving toward the speaker.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_giving_receiving_2"
+  },
+  {
+    "id": "item_giving_receiving_3",
+    "lesson_id": "lesson_27_giving_receiving",
+    "concept_id": "giving_receiving",
+    "primary_error_category": "word_order",
+    "question_type": "mcq",
+    "prompt": "私は弟_____プレゼントをあげました。",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "を",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is に. に marks the recipient of あげる."
+      },
+      {
+        "id": "opt_2",
+        "text": "で",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is に. に marks the recipient of あげる."
+      },
+      {
+        "id": "opt_3",
+        "text": "に",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "が",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is に. に marks the recipient of あげる."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "に marks the recipient of あげる.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_giving_receiving_3"
+  },
+  {
+    "id": "item_adjective_links_1",
+    "lesson_id": "lesson_28_adjective_links",
+    "concept_id": "adjective_links",
+    "primary_error_category": "adjective_conjugation",
+    "question_type": "mcq",
+    "prompt": "この店は安_____、便利です。",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "いて",
+        "error_category": "adjective_conjugation",
+        "why_wrong": "The correct choice is くて. 安い drops the final い and takes くて."
+      },
+      {
+        "id": "opt_2",
+        "text": "で",
+        "error_category": "adjective_conjugation",
+        "why_wrong": "The correct choice is くて. 安い drops the final い and takes くて."
+      },
+      {
+        "id": "opt_3",
+        "text": "に",
+        "error_category": "adjective_conjugation",
+        "why_wrong": "The correct choice is くて. 安い drops the final い and takes くて."
+      },
+      {
+        "id": "opt_4",
+        "text": "くて",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "安い drops the final い and takes くて.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_adjective_links_1"
+  },
+  {
+    "id": "item_adjective_links_2",
+    "lesson_id": "lesson_28_adjective_links",
+    "concept_id": "adjective_links",
+    "primary_error_category": "adjective_conjugation",
+    "question_type": "mcq",
+    "prompt": "Which expression means 'speak quietly'?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "静かの話す",
+        "error_category": "adjective_conjugation",
+        "why_wrong": "The correct choice is 静かに話す. 静か is a な-adjective and takes に to modify 話す."
+      },
+      {
+        "id": "opt_2",
+        "text": "静かに話す",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "静かく話す",
+        "error_category": "adjective_conjugation",
+        "why_wrong": "The correct choice is 静かに話す. 静か is a な-adjective and takes に to modify 話す."
+      },
+      {
+        "id": "opt_4",
+        "text": "静かな話す",
+        "error_category": "adjective_conjugation",
+        "why_wrong": "The correct choice is 静かに話す. 静か is a な-adjective and takes に to modify 話す."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "静か is a な-adjective and takes に to modify 話す.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_adjective_links_2"
+  },
+  {
+    "id": "item_adjective_links_3",
+    "lesson_id": "lesson_28_adjective_links",
+    "concept_id": "adjective_links",
+    "primary_error_category": "adjective_conjugation",
+    "question_type": "mcq",
+    "prompt": "寒く_____。(It got cold.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "でした",
+        "error_category": "adjective_conjugation",
+        "why_wrong": "The correct choice is なりました. An い-adjective takes く before なる to express a change of state."
+      },
+      {
+        "id": "opt_2",
+        "text": "でしたか",
+        "error_category": "adjective_conjugation",
+        "why_wrong": "The correct choice is なりました. An い-adjective takes く before なる to express a change of state."
+      },
+      {
+        "id": "opt_3",
+        "text": "なりました",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "です",
+        "error_category": "adjective_conjugation",
+        "why_wrong": "The correct choice is なりました. An い-adjective takes く before なる to express a change of state."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "An い-adjective takes く before なる to express a change of state.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_adjective_links_3"
+  },
+  {
+    "id": "item_degrees_limits_1",
+    "lesson_id": "lesson_29_degrees_limits",
+    "concept_id": "degrees_limits",
+    "primary_error_category": "quantities",
+    "question_type": "mcq",
+    "prompt": "この本はあまり_____です。(This book is not very interesting.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "おもしろい",
+        "error_category": "quantities",
+        "why_wrong": "The correct choice is おもしろくない. あまり pairs with a negative form in this meaning."
+      },
+      {
+        "id": "opt_2",
+        "text": "おもしろかった",
+        "error_category": "quantities",
+        "why_wrong": "The correct choice is おもしろくない. あまり pairs with a negative form in this meaning."
+      },
+      {
+        "id": "opt_3",
+        "text": "おもしろくて",
+        "error_category": "quantities",
+        "why_wrong": "The correct choice is おもしろくない. あまり pairs with a negative form in this meaning."
+      },
+      {
+        "id": "opt_4",
+        "text": "おもしろくない",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "あまり pairs with a negative form in this meaning.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_degrees_limits_1"
+  },
+  {
+    "id": "item_degrees_limits_2",
+    "lesson_id": "lesson_29_degrees_limits",
+    "concept_id": "degrees_limits",
+    "primary_error_category": "quantities",
+    "question_type": "mcq",
+    "prompt": "百円しか_____。(I have only 100 yen.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "ありません",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "あります",
+        "error_category": "quantities",
+        "why_wrong": "The correct choice is ありません. しか requires a negative predicate."
+      },
+      {
+        "id": "opt_3",
+        "text": "ありました",
+        "error_category": "quantities",
+        "why_wrong": "The correct choice is ありません. しか requires a negative predicate."
+      },
+      {
+        "id": "opt_4",
+        "text": "ある",
+        "error_category": "quantities",
+        "why_wrong": "The correct choice is ありません. しか requires a negative predicate."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "しか requires a negative predicate.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_degrees_limits_2"
+  },
+  {
+    "id": "item_degrees_limits_3",
+    "lesson_id": "lesson_29_degrees_limits",
+    "concept_id": "degrees_limits",
+    "primary_error_category": "quantities",
+    "question_type": "mcq",
+    "prompt": "クラスでだれが_____背が高いですか。(Who is the tallest in class?)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "たぶん",
+        "error_category": "quantities",
+        "why_wrong": "The correct choice is 一番. 一番 expresses the highest degree within the group."
+      },
+      {
+        "id": "opt_2",
+        "text": "もう",
+        "error_category": "quantities",
+        "why_wrong": "The correct choice is 一番. 一番 expresses the highest degree within the group."
+      },
+      {
+        "id": "opt_3",
+        "text": "一番",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "少し",
+        "error_category": "quantities",
+        "why_wrong": "The correct choice is 一番. 一番 expresses the highest degree within the group."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "一番 expresses the highest degree within the group.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_degrees_limits_3"
+  },
+  {
+    "id": "item_connectors_1",
+    "lesson_id": "lesson_30_connectors",
+    "concept_id": "connectors",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "明日はテストです。_____、今夜は勉強します。(The second sentence is a consequence.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "でも",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is それで. それで introduces an outcome related to the preceding situation."
+      },
+      {
+        "id": "opt_2",
+        "text": "それとも",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is それで. それで introduces an outcome related to the preceding situation."
+      },
+      {
+        "id": "opt_3",
+        "text": "たとえば",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is それで. それで introduces an outcome related to the preceding situation."
+      },
+      {
+        "id": "opt_4",
+        "text": "それで",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "それで introduces an outcome related to the preceding situation.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_connectors_1"
+  },
+  {
+    "id": "item_connectors_2",
+    "lesson_id": "lesson_30_connectors",
+    "concept_id": "connectors",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "このかばんは軽いです_____、少し高いです。(It is light, but a little expensive.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "が",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "から",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is が. At the end of this clause, が introduces the contrast."
+      },
+      {
+        "id": "opt_3",
+        "text": "まで",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is が. At the end of this clause, が introduces the contrast."
+      },
+      {
+        "id": "opt_4",
+        "text": "しか",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is が. At the end of this clause, が introduces the contrast."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "At the end of this clause, が introduces the contrast.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_connectors_2"
+  },
+  {
+    "id": "item_connectors_3",
+    "lesson_id": "lesson_30_connectors",
+    "concept_id": "connectors",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "駅で友だちに会いました。_____、いっしょに映画を見ました。(After that, we watched a movie together.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "どうして",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is それから. それから links the meeting to a later action."
+      },
+      {
+        "id": "opt_2",
+        "text": "それから",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "しかし",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is それから. それから links the meeting to a later action."
+      },
+      {
+        "id": "opt_4",
+        "text": "それとも",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is それから. それから links the meeting to a later action."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "それから links the meeting to a later action.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_connectors_3"
+  },
+  {
+    "id": "item_frequency_change_1",
+    "lesson_id": "lesson_31_frequency_change",
+    "concept_id": "frequency_change",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "「もう昼ごはんを食べましたか。」「いいえ、_____です。」",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "もう",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is まだ. まだです is a short reply meaning not yet."
+      },
+      {
+        "id": "opt_2",
+        "text": "とても",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is まだ. まだです is a short reply meaning not yet."
+      },
+      {
+        "id": "opt_3",
+        "text": "いつも",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is まだ. まだです is a short reply meaning not yet."
+      },
+      {
+        "id": "opt_4",
+        "text": "まだ",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "まだです is a short reply meaning not yet.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_frequency_change_1"
+  },
+  {
+    "id": "item_frequency_change_2",
+    "lesson_id": "lesson_31_frequency_change",
+    "concept_id": "frequency_change",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "「宿題は終わりましたか。」「はい、_____終わりました。」(Yes, I already finished.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "もう",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "まだ",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is もう. もう plus past tense expresses a completed action."
+      },
+      {
+        "id": "opt_3",
+        "text": "これから",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is もう. もう plus past tense expresses a completed action."
+      },
+      {
+        "id": "opt_4",
+        "text": "ときどき",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is もう. もう plus past tense expresses a completed action."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "もう plus past tense expresses a completed action.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_frequency_change_2"
+  },
+  {
+    "id": "item_frequency_change_3",
+    "lesson_id": "lesson_31_frequency_change",
+    "concept_id": "frequency_change",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "_____昼ごはんを食べます。(I am about to eat lunch.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "去年",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is これから. これから refers to what will happen from now on."
+      },
+      {
+        "id": "opt_2",
+        "text": "これから",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "さっき",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is これから. これから refers to what will happen from now on."
+      },
+      {
+        "id": "opt_4",
+        "text": "きのう",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is これから. これから refers to what will happen from now on."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "これから refers to what will happen from now on.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_frequency_change_3"
+  },
+  {
+    "id": "item_negative_requests_1",
+    "lesson_id": "lesson_32_negative_requests",
+    "concept_id": "negative_requests",
+    "primary_error_category": "politeness",
+    "question_type": "mcq",
+    "prompt": "教室で食べ_____ください。(Please don't eat in the classroom.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "ない",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ないで. A negative request uses the ない-form followed by でください."
+      },
+      {
+        "id": "opt_2",
+        "text": "なく",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ないで. A negative request uses the ない-form followed by でください."
+      },
+      {
+        "id": "opt_3",
+        "text": "ないで",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "なくて",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ないで. A negative request uses the ない-form followed by でください."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "A negative request uses the ない-form followed by でください.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_negative_requests_1"
+  },
+  {
+    "id": "item_negative_requests_2",
+    "lesson_id": "lesson_32_negative_requests",
+    "concept_id": "negative_requests",
+    "primary_error_category": "politeness",
+    "question_type": "mcq",
+    "prompt": "「今日は出かけたく_____です。」(I don't want to go out today.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "ない",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "なく",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ない. Change たい to たくない for present negative desire."
+      },
+      {
+        "id": "opt_3",
+        "text": "ないな",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ない. Change たい to たくない for present negative desire."
+      },
+      {
+        "id": "opt_4",
+        "text": "なかった",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ない. Change たい to たくない for present negative desire."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "Change たい to たくない for present negative desire.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_negative_requests_2"
+  },
+  {
+    "id": "item_negative_requests_3",
+    "lesson_id": "lesson_32_negative_requests",
+    "concept_id": "negative_requests",
+    "primary_error_category": "politeness",
+    "question_type": "mcq",
+    "prompt": "「熱があります。」「早く寝た_____いいですよ。」",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "まで",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ほうが. The past form followed by ほうがいい gives positive advice."
+      },
+      {
+        "id": "opt_2",
+        "text": "ほうが",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "よりで",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ほうが. The past form followed by ほうがいい gives positive advice."
+      },
+      {
+        "id": "opt_4",
+        "text": "ことに",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ほうが. The past form followed by ほうがいい gives positive advice."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "The past form followed by ほうがいい gives positive advice.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_negative_requests_3"
+  },
+  {
+    "id": "item_sentence_composition_1",
+    "lesson_id": "lesson_33_sentence_composition",
+    "concept_id": "sentence_composition",
+    "primary_error_category": "word_order",
+    "question_type": "mcq",
+    "prompt": "Choose the grammatical sentence meaning 'I read a book at the library.'",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "図書館で読みました本を。",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is 図書館で本を読みました。. The action location takes で, the direct object takes を, and the predicate ends the clause."
+      },
+      {
+        "id": "opt_2",
+        "text": "本が図書館を読みました。",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is 図書館で本を読みました。. The action location takes で, the direct object takes を, and the predicate ends the clause."
+      },
+      {
+        "id": "opt_3",
+        "text": "図書館で本を読みました。",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "図書館を本で読みました。",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is 図書館で本を読みました。. The action location takes で, the direct object takes を, and the predicate ends the clause."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "The action location takes で, the direct object takes を, and the predicate ends the clause.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_sentence_composition_1"
+  },
+  {
+    "id": "item_sentence_composition_2",
+    "lesson_id": "lesson_33_sentence_composition",
+    "concept_id": "sentence_composition",
+    "primary_error_category": "word_order",
+    "question_type": "mcq",
+    "prompt": "Choose the phrase meaning 'the cake I made yesterday'.",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "ケーキ昨日作った",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is 昨日作ったケーキ. The plain past clause 昨日作った immediately modifies ケーキ."
+      },
+      {
+        "id": "opt_2",
+        "text": "昨日作りますケーキ",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is 昨日作ったケーキ. The plain past clause 昨日作った immediately modifies ケーキ."
+      },
+      {
+        "id": "opt_3",
+        "text": "昨日ケーキが作った",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is 昨日作ったケーキ. The plain past clause 昨日作った immediately modifies ケーキ."
+      },
+      {
+        "id": "opt_4",
+        "text": "昨日作ったケーキ",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "The plain past clause 昨日作った immediately modifies ケーキ.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_sentence_composition_2"
+  },
+  {
+    "id": "item_sentence_composition_3",
+    "lesson_id": "lesson_33_sentence_composition",
+    "concept_id": "sentence_composition",
+    "primary_error_category": "word_order",
+    "question_type": "mcq",
+    "prompt": "Which order means 'a friend will come at 3 p.m.'?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "午後三時で友だちを来ます。",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is 午後三時に友だちが来ます。. に marks the time and が marks the person who comes."
+      },
+      {
+        "id": "opt_2",
+        "text": "午後三時に友だちが来ます。",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "午後三時が友だちに来ます。",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is 午後三時に友だちが来ます。. に marks the time and が marks the person who comes."
+      },
+      {
+        "id": "opt_4",
+        "text": "友だちを来ます午後三時に。",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is 午後三時に友だちが来ます。. に marks the time and が marks the person who comes."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "に marks the time and が marks the person who comes.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_sentence_composition_3"
+  },
+  {
+    "id": "item_method_suffix_1",
+    "lesson_id": "lesson_34_method_suffix",
+    "concept_id": "method_suffix",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "この料理の作り_____を教えてください。",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "ながら",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 方. The stem 作り takes 方 to form the noun 作り方, a way of making something."
+      },
+      {
+        "id": "opt_2",
+        "text": "だけ",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 方. The stem 作り takes 方 to form the noun 作り方, a way of making something."
+      },
+      {
+        "id": "opt_3",
+        "text": "方",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "こと",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 方. The stem 作り takes 方 to form the noun 作り方, a way of making something."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "The stem 作り takes 方 to form the noun 作り方, a way of making something.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_method_suffix_1"
+  },
+  {
+    "id": "item_method_suffix_2",
+    "lesson_id": "lesson_34_method_suffix",
+    "concept_id": "method_suffix",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "この字は小さくて、読み_____です。(The letters are small and difficult to read.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "やすい",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is にくい. にくい joins a verb stem to express difficulty."
+      },
+      {
+        "id": "opt_2",
+        "text": "たい",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is にくい. にくい joins a verb stem to express difficulty."
+      },
+      {
+        "id": "opt_3",
+        "text": "ながら",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is にくい. にくい joins a verb stem to express difficulty."
+      },
+      {
+        "id": "opt_4",
+        "text": "にくい",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "にくい joins a verb stem to express difficulty.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_method_suffix_2"
+  },
+  {
+    "id": "item_method_suffix_3",
+    "lesson_id": "lesson_34_method_suffix",
+    "concept_id": "method_suffix",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "この道は広くて、歩き_____です。(This road is wide and easy to walk along.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "やすい",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "にくい",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is やすい. やすい joins a verb stem to express ease."
+      },
+      {
+        "id": "opt_3",
+        "text": "なかった",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is やすい. やすい joins a verb stem to express ease."
+      },
+      {
+        "id": "opt_4",
+        "text": "でしょう",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is やすい. やすい joins a verb stem to express ease."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "やすい joins a verb stem to express ease.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_method_suffix_3"
+  },
+  {
+    "id": "item_plans_predictions_1",
+    "lesson_id": "lesson_35_plans_predictions",
+    "concept_id": "plans_predictions",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "夏休みに日本へ_____つもりです。(I intend to go to Japan.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "行きます",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 行く. An affirmative intention uses the dictionary form directly before つもり."
+      },
+      {
+        "id": "opt_2",
+        "text": "行き",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 行く. An affirmative intention uses the dictionary form directly before つもり."
+      },
+      {
+        "id": "opt_3",
+        "text": "行く",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "行って",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 行く. An affirmative intention uses the dictionary form directly before つもり."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "An affirmative intention uses the dictionary form directly before つもり.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_plans_predictions_1"
+  },
+  {
+    "id": "item_plans_predictions_2",
+    "lesson_id": "lesson_35_plans_predictions",
+    "concept_id": "plans_predictions",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "たぶん明日も暑い_____。(It will probably be hot tomorrow too.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "でした",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is でしょう. でしょう expresses a tentative prediction."
+      },
+      {
+        "id": "opt_2",
+        "text": "ではありません",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is でしょう. でしょう expresses a tentative prediction."
+      },
+      {
+        "id": "opt_3",
+        "text": "ています",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is でしょう. でしょう expresses a tentative prediction."
+      },
+      {
+        "id": "opt_4",
+        "text": "でしょう",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "でしょう expresses a tentative prediction.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_plans_predictions_2"
+  },
+  {
+    "id": "item_plans_predictions_3",
+    "lesson_id": "lesson_35_plans_predictions",
+    "concept_id": "plans_predictions",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "「いい天気です_____。」「ええ、本当に。」",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "ね",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "か",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is ね. ね invites agreement, which the second speaker gives."
+      },
+      {
+        "id": "opt_3",
+        "text": "を",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is ね. ね invites agreement, which the second speaker gives."
+      },
+      {
+        "id": "opt_4",
+        "text": "に",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is ね. ね invites agreement, which the second speaker gives."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "ね invites agreement, which the second speaker gives.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_plans_predictions_3"
+  },
+  {
+    "id": "item_samples_distribution_1",
+    "lesson_id": "lesson_36_samples_distribution",
+    "concept_id": "samples_distribution",
+    "primary_error_category": "particle",
+    "question_type": "mcq",
+    "prompt": "りんご_____みかんなどを買いました。(I bought things like apples and mandarins.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "まで",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is や. や lists examples without claiming that these are the only items."
+      },
+      {
+        "id": "opt_2",
+        "text": "や",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "か",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is や. や lists examples without claiming that these are the only items."
+      },
+      {
+        "id": "opt_4",
+        "text": "より",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is や. や lists examples without claiming that these are the only items."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "や lists examples without claiming that these are the only items.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_samples_distribution_1"
+  },
+  {
+    "id": "item_samples_distribution_2",
+    "lesson_id": "lesson_36_samples_distribution",
+    "concept_id": "samples_distribution",
+    "primary_error_category": "particle",
+    "question_type": "mcq",
+    "prompt": "電車_____バスで行きましょう。(Let's go by train or bus.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "や",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is か. か offers two alternatives here."
+      },
+      {
+        "id": "opt_2",
+        "text": "を",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is か. か offers two alternatives here."
+      },
+      {
+        "id": "opt_3",
+        "text": "も",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is か. か offers two alternatives here."
+      },
+      {
+        "id": "opt_4",
+        "text": "か",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "か offers two alternatives here.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_samples_distribution_2"
+  },
+  {
+    "id": "item_samples_distribution_3",
+    "lesson_id": "lesson_36_samples_distribution",
+    "concept_id": "samples_distribution",
+    "primary_error_category": "particle",
+    "question_type": "mcq",
+    "prompt": "一人一つ_____取ってください。(Please take one each.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "ずつ",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "ごろ",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is ずつ. ずつ distributes the quantity to each person."
+      },
+      {
+        "id": "opt_3",
+        "text": "しか",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is ずつ. ずつ distributes the quantity to each person."
+      },
+      {
+        "id": "opt_4",
+        "text": "より",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is ずつ. ずつ distributes the quantity to each person."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "ずつ distributes the quantity to each person.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_samples_distribution_3"
+  },
+  {
+    "id": "item_everyday_patterns_1",
+    "lesson_id": "lesson_37_everyday_patterns",
+    "concept_id": "everyday_patterns",
+    "primary_error_category": "politeness",
+    "question_type": "mcq",
+    "prompt": "店で「コーヒーを一つ_____。」(One coffee, please.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "しました",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ください. A noun and quantity before ください make a polite request for the item."
+      },
+      {
+        "id": "opt_2",
+        "text": "ください",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "あります",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ください. A noun and quantity before ください make a polite request for the item."
+      },
+      {
+        "id": "opt_4",
+        "text": "います",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ください. A noun and quantity before ください make a polite request for the item."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "A noun and quantity before ください make a polite request for the item.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_everyday_patterns_1"
+  },
+  {
+    "id": "item_everyday_patterns_2",
+    "lesson_id": "lesson_37_everyday_patterns",
+    "concept_id": "everyday_patterns",
+    "primary_error_category": "politeness",
+    "question_type": "mcq",
+    "prompt": "受付で「_____、トイレはどこですか。」(Excuse me, where is the restroom?)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "おかえりなさい",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is すみません. すみません politely gets someone's attention."
+      },
+      {
+        "id": "opt_2",
+        "text": "おやすみなさい",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is すみません. すみません politely gets someone's attention."
+      },
+      {
+        "id": "opt_3",
+        "text": "すみません",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "いただきます",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is すみません. すみません politely gets someone's attention."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "すみません politely gets someone's attention.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_everyday_patterns_2"
+  },
+  {
+    "id": "item_everyday_patterns_3",
+    "lesson_id": "lesson_37_everyday_patterns",
+    "concept_id": "everyday_patterns",
+    "primary_error_category": "politeness",
+    "question_type": "mcq",
+    "prompt": "「_____、座ってください。」(Please, have a seat.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "どうぞ",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "どうして",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is どうぞ. どうぞ politely invites someone to proceed."
+      },
+      {
+        "id": "opt_3",
+        "text": "どこの",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is どうぞ. どうぞ politely invites someone to proceed."
+      },
+      {
+        "id": "opt_4",
+        "text": "どちらが",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is どうぞ. どうぞ politely invites someone to proceed."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "どうぞ politely invites someone to proceed.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_everyday_patterns_3"
+  },
+  {
+    "id": "item_review_1_82",
+    "lesson_id": "lesson_1_particles_wa_ga",
+    "concept_id": "particle_wa_ga",
+    "primary_error_category": "word_order",
+    "question_type": "mcq",
+    "prompt": "Choose the sentence that asks 'Who wrote this letter?'",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "書きましたこの手紙だれが。",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is だれがこの手紙を書きましたか。. が marks だれ as the subject; を marks the letter as the direct object."
+      },
+      {
+        "id": "opt_2",
+        "text": "だれがこの手紙を書きましたか。",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "この手紙がだれを書きましたか。",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is だれがこの手紙を書きましたか。. が marks だれ as the subject; を marks the letter as the direct object."
+      },
+      {
+        "id": "opt_4",
+        "text": "だれをこの手紙が書きましたか。",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is だれがこの手紙を書きましたか。. が marks だれ as the subject; を marks the letter as the direct object."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "が marks だれ as the subject; を marks the letter as the direct object.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_1_82"
+  },
+  {
+    "id": "item_review_1_83",
+    "lesson_id": "lesson_1_particles_wa_ga",
+    "concept_id": "particle_wa_ga",
+    "primary_error_category": "particle",
+    "question_type": "mcq",
+    "prompt": "どのかばん_____田中さんのですか。(Which bag is Tanaka's?)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "で",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is が. Use が to identify the subject requested by どのかばん."
+      },
+      {
+        "id": "opt_2",
+        "text": "へ",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is が. Use が to identify the subject requested by どのかばん."
+      },
+      {
+        "id": "opt_3",
+        "text": "が",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "を",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is が. Use が to identify the subject requested by どのかばん."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "Use が to identify the subject requested by どのかばん.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_1_83"
+  },
+  {
+    "id": "item_review_1_84",
+    "lesson_id": "lesson_1_particles_wa_ga",
+    "concept_id": "particle_wa_ga",
+    "primary_error_category": "particle",
+    "question_type": "mcq",
+    "prompt": "朝ごはん_____パンです。(As for breakfast, it is bread.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "を",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is は. は marks 朝ごはん as the topic."
+      },
+      {
+        "id": "opt_2",
+        "text": "で",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is は. は marks 朝ごはん as the topic."
+      },
+      {
+        "id": "opt_3",
+        "text": "へ",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is は. は marks 朝ごはん as the topic."
+      },
+      {
+        "id": "opt_4",
+        "text": "は",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "は marks 朝ごはん as the topic.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_1_84"
+  },
+  {
+    "id": "item_review_3_85",
+    "lesson_id": "lesson_3_particles_more",
+    "concept_id": "particle_to",
+    "primary_error_category": "particle",
+    "question_type": "mcq",
+    "prompt": "母_____買い物に行きました。(I went shopping with my mother.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "まで",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is と. と marks the person accompanying you."
+      },
+      {
+        "id": "opt_2",
+        "text": "と",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "を",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is と. と marks the person accompanying you."
+      },
+      {
+        "id": "opt_4",
+        "text": "の",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is と. と marks the person accompanying you."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "と marks the person accompanying you.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_3_85"
+  },
+  {
+    "id": "item_review_3_86",
+    "lesson_id": "lesson_3_particles_more",
+    "concept_id": "particle_mo",
+    "primary_error_category": "particle",
+    "question_type": "mcq",
+    "prompt": "「私も行きます。」What does も mean here?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "only",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is also. も adds the speaker to the people going."
+      },
+      {
+        "id": "opt_2",
+        "text": "until",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is also. も adds the speaker to the people going."
+      },
+      {
+        "id": "opt_3",
+        "text": "also",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "from",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is also. も adds the speaker to the people going."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "も adds the speaker to the people going.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_3_86"
+  },
+  {
+    "id": "item_review_3_87",
+    "lesson_id": "lesson_3_particles_more",
+    "concept_id": "particle_kara_made",
+    "primary_error_category": "particle",
+    "question_type": "mcq",
+    "prompt": "授業は九時から十一時_____です。",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "より",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is まで. まで marks the ending time."
+      },
+      {
+        "id": "opt_2",
+        "text": "しか",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is まで. まで marks the ending time."
+      },
+      {
+        "id": "opt_3",
+        "text": "を",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is まで. まで marks the ending time."
+      },
+      {
+        "id": "opt_4",
+        "text": "まで",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "まで marks the ending time.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_3_87"
+  },
+  {
+    "id": "item_review_3_88",
+    "lesson_id": "lesson_3_particles_more",
+    "concept_id": "particle_no",
+    "primary_error_category": "word_order",
+    "question_type": "mcq",
+    "prompt": "Choose the noun phrase meaning 'my friend's bicycle'.",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "友だちの自転車",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "友だちに自転車",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is 友だちの自転車. The possessor 友だち comes before の and the possessed item."
+      },
+      {
+        "id": "opt_3",
+        "text": "自転車の友だち",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is 友だちの自転車. The possessor 友だち comes before の and the possessed item."
+      },
+      {
+        "id": "opt_4",
+        "text": "友だちを自転車",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is 友だちの自転車. The possessor 友だち comes before の and the possessed item."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "The possessor 友だち comes before の and the possessed item.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_3_88"
+  },
+  {
+    "id": "item_review_4_89",
+    "lesson_id": "lesson_4_desu_existence",
+    "concept_id": "copula_desu_forms",
+    "primary_error_category": "politeness",
+    "question_type": "mcq",
+    "prompt": "昨日は休み_____。(Yesterday was a day off.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "ます",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is でした. でした is the affirmative past of です."
+      },
+      {
+        "id": "opt_2",
+        "text": "ません",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is でした. でした is the affirmative past of です."
+      },
+      {
+        "id": "opt_3",
+        "text": "でした",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "です",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is でした. でした is the affirmative past of です."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "でした is the affirmative past of です.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_4_89"
+  },
+  {
+    "id": "item_review_4_90",
+    "lesson_id": "lesson_4_desu_existence",
+    "concept_id": "copula_desu_forms",
+    "primary_error_category": "politeness",
+    "question_type": "mcq",
+    "prompt": "この人は先生_____。(This person is not a teacher. Use the formal polite negative.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "でした",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ではありません. ではありません negates a noun politely."
+      },
+      {
+        "id": "opt_2",
+        "text": "です",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ではありません. ではありません negates a noun politely."
+      },
+      {
+        "id": "opt_3",
+        "text": "がいます",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ではありません. ではありません negates a noun politely."
+      },
+      {
+        "id": "opt_4",
+        "text": "ではありません",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "ではありません negates a noun politely.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_4_90"
+  },
+  {
+    "id": "item_review_4_91",
+    "lesson_id": "lesson_4_desu_existence",
+    "concept_id": "existence_arimasu_imasu",
+    "primary_error_category": "verb_conjugation",
+    "question_type": "mcq",
+    "prompt": "公園に犬が_____。",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "います",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "あります",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is います. Use います for an animal's presence."
+      },
+      {
+        "id": "opt_3",
+        "text": "です",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is います. Use います for an animal's presence."
+      },
+      {
+        "id": "opt_4",
+        "text": "します",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is います. Use います for an animal's presence."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "Use います for an animal's presence.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_4_91"
+  },
+  {
+    "id": "item_review_4_92",
+    "lesson_id": "lesson_4_desu_existence",
+    "concept_id": "existence_arimasu_imasu",
+    "primary_error_category": "verb_conjugation",
+    "question_type": "mcq",
+    "prompt": "この町に図書館が_____。",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "たべます",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is あります. A library is inanimate, so use あります for existence."
+      },
+      {
+        "id": "opt_2",
+        "text": "あります",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "います",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is あります. A library is inanimate, so use あります for existence."
+      },
+      {
+        "id": "opt_4",
+        "text": "いきます",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is あります. A library is inanimate, so use あります for existence."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "A library is inanimate, so use あります for existence.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_4_92"
+  },
+  {
+    "id": "item_review_5_93",
+    "lesson_id": "lesson_5_verb_forms",
+    "concept_id": "verb_masu_forms",
+    "primary_error_category": "verb_conjugation",
+    "question_type": "mcq",
+    "prompt": "きのうは雨で、公園に行き_____。(I did not go to the park yesterday.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "ません",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is ませんでした. The polite past negative ending is ませんでした."
+      },
+      {
+        "id": "opt_2",
+        "text": "ました",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is ませんでした. The polite past negative ending is ませんでした."
+      },
+      {
+        "id": "opt_3",
+        "text": "ます",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is ませんでした. The polite past negative ending is ませんでした."
+      },
+      {
+        "id": "opt_4",
+        "text": "ませんでした",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "The polite past negative ending is ませんでした.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_5_93"
+  },
+  {
+    "id": "item_review_5_94",
+    "lesson_id": "lesson_5_verb_forms",
+    "concept_id": "verb_masu_forms",
+    "primary_error_category": "verb_conjugation",
+    "question_type": "mcq",
+    "prompt": "毎朝コーヒーを_____。(I drink coffee every morning. Use polite form.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "飲みます",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "飲みました",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is 飲みます. 飲みます is the polite nonpast affirmative, appropriate for a habit."
+      },
+      {
+        "id": "opt_3",
+        "text": "飲みませんでした",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is 飲みます. 飲みます is the polite nonpast affirmative, appropriate for a habit."
+      },
+      {
+        "id": "opt_4",
+        "text": "飲んで",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is 飲みます. 飲みます is the polite nonpast affirmative, appropriate for a habit."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "飲みます is the polite nonpast affirmative, appropriate for a habit.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_5_94"
+  },
+  {
+    "id": "item_review_5_95",
+    "lesson_id": "lesson_5_verb_forms",
+    "concept_id": "verb_dictionary_form",
+    "primary_error_category": "verb_conjugation",
+    "question_type": "mcq",
+    "prompt": "Which is the dictionary form of 書きます?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "書いた",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is 書く. 書きます is the polite form of the godan verb 書く."
+      },
+      {
+        "id": "opt_2",
+        "text": "書く",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "書きる",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is 書く. 書きます is the polite form of the godan verb 書く."
+      },
+      {
+        "id": "opt_4",
+        "text": "書いて",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is 書く. 書きます is the polite form of the godan verb 書く."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "書きます is the polite form of the godan verb 書く.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_5_95"
+  },
+  {
+    "id": "item_review_5_96",
+    "lesson_id": "lesson_5_verb_forms",
+    "concept_id": "verb_dictionary_form",
+    "primary_error_category": "verb_conjugation",
+    "question_type": "mcq",
+    "prompt": "Which is the dictionary form of 来ます (きます)?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "来ます (くます)",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is 来る (くる). The irregular verb 来る is read くる in dictionary form."
+      },
+      {
+        "id": "opt_2",
+        "text": "来て (きて)",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is 来る (くる). The irregular verb 来る is read くる in dictionary form."
+      },
+      {
+        "id": "opt_3",
+        "text": "来る (くる)",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "来る (きる)",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is 来る (くる). The irregular verb 来る is read くる in dictionary form."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "The irregular verb 来る is read くる in dictionary form.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_5_96"
+  },
+  {
+    "id": "item_review_7_97",
+    "lesson_id": "lesson_7_verb_patterns_active",
+    "concept_id": "pattern_te_imasu",
+    "primary_error_category": "verb_conjugation",
+    "question_type": "mcq",
+    "prompt": "今、弟は本を読んで_____。(My brother is reading now.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "います",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "あります",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is います. 読んでいます describes an action in progress."
+      },
+      {
+        "id": "opt_3",
+        "text": "ください",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is います. 読んでいます describes an action in progress."
+      },
+      {
+        "id": "opt_4",
+        "text": "しましょう",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is います. 読んでいます describes an action in progress."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "読んでいます describes an action in progress.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_7_97"
+  },
+  {
+    "id": "item_review_7_98",
+    "lesson_id": "lesson_7_verb_patterns_active",
+    "concept_id": "pattern_mashou_mashouka",
+    "primary_error_category": "politeness",
+    "question_type": "mcq",
+    "prompt": "時間ですね。始め_____。(It's time. Let's begin.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "ませんでした",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ましょう. The verb stem plus ましょう proposes doing the action."
+      },
+      {
+        "id": "opt_2",
+        "text": "ましょう",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "ました",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ましょう. The verb stem plus ましょう proposes doing the action."
+      },
+      {
+        "id": "opt_4",
+        "text": "ません",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ましょう. The verb stem plus ましょう proposes doing the action."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "The verb stem plus ましょう proposes doing the action.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_7_98"
+  },
+  {
+    "id": "item_review_7_99",
+    "lesson_id": "lesson_7_verb_patterns_active",
+    "concept_id": "pattern_tai_desu",
+    "primary_error_category": "verb_conjugation",
+    "question_type": "mcq",
+    "prompt": "来年、北海道へ行き_____です。(I want to go to Hokkaido next year.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "ている",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is たい. 行きたい expresses a desire to go."
+      },
+      {
+        "id": "opt_2",
+        "text": "ほしい",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is たい. 行きたい expresses a desire to go."
+      },
+      {
+        "id": "opt_3",
+        "text": "たい",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "ます",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is たい. 行きたい expresses a desire to go."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "行きたい expresses a desire to go.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_7_99"
+  },
+  {
+    "id": "item_review_8_100",
+    "lesson_id": "lesson_8_verb_patterns_complex",
+    "concept_id": "pattern_naide_kudasai",
+    "primary_error_category": "politeness",
+    "question_type": "mcq",
+    "prompt": "ここで写真を撮ら_____ください。(Please don't take photos here.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "なくて",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ないで. 撮らない plus でください is the negative request."
+      },
+      {
+        "id": "opt_2",
+        "text": "ない",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ないで. 撮らない plus でください is the negative request."
+      },
+      {
+        "id": "opt_3",
+        "text": "ながら",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is ないで. 撮らない plus でください is the negative request."
+      },
+      {
+        "id": "opt_4",
+        "text": "ないで",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "撮らない plus でください is the negative request.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_8_100"
+  },
+  {
+    "id": "item_review_8_101",
+    "lesson_id": "lesson_8_verb_patterns_complex",
+    "concept_id": "pattern_nagara",
+    "primary_error_category": "verb_conjugation",
+    "question_type": "mcq",
+    "prompt": "音楽を聞き_____、勉強します。",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "まで",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is ながら. The stem 聞き with ながら describes an action occurring alongside study."
+      },
+      {
+        "id": "opt_2",
+        "text": "ながら",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "から",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is ながら. The stem 聞き with ながら describes an action occurring alongside study."
+      },
+      {
+        "id": "opt_4",
+        "text": "あとで",
+        "error_category": "verb_conjugation",
+        "why_wrong": "The correct choice is ながら. The stem 聞き with ながら describes an action occurring alongside study."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "The stem 聞き with ながら describes an action occurring alongside study.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_8_101"
+  },
+  {
+    "id": "item_review_8_102",
+    "lesson_id": "lesson_8_verb_patterns_complex",
+    "concept_id": "pattern_kara_reason",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "明日は早いです_____、もう寝ます。(I'm going to bed now because I have an early start tomorrow.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "より",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is から. から gives the reason for going to bed."
+      },
+      {
+        "id": "opt_2",
+        "text": "しか",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is から. から gives the reason for going to bed."
+      },
+      {
+        "id": "opt_3",
+        "text": "から",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "まで",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is から. から gives the reason for going to bed."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "から gives the reason for going to bed.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_8_102"
+  },
+  {
+    "id": "item_review_8_103",
+    "lesson_id": "lesson_8_verb_patterns_complex",
+    "concept_id": "pattern_mae_ni",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "ごはんを_____前に、手を洗います。",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "食べた",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 食べる. Use the dictionary form before 前に."
+      },
+      {
+        "id": "opt_2",
+        "text": "食べて",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 食べる. Use the dictionary form before 前に."
+      },
+      {
+        "id": "opt_3",
+        "text": "食べます",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 食べる. Use the dictionary form before 前に."
+      },
+      {
+        "id": "opt_4",
+        "text": "食べる",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "Use the dictionary form before 前に.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_8_103"
+  },
+  {
+    "id": "item_review_8_104",
+    "lesson_id": "lesson_8_verb_patterns_complex",
+    "concept_id": "pattern_ato_de",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "宿題を_____後で、テレビを見ます。",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "した",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "する",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is した. A verb takes its plain past form before 後で."
+      },
+      {
+        "id": "opt_3",
+        "text": "して",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is した. A verb takes its plain past form before 後で."
+      },
+      {
+        "id": "opt_4",
+        "text": "します",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is した. A verb takes its plain past form before 後で."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "A verb takes its plain past form before 後で.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_8_104"
+  },
+  {
+    "id": "item_review_8_105",
+    "lesson_id": "lesson_8_verb_patterns_complex",
+    "concept_id": "pattern_hou_ga_ii",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "疲れていますね。少し休んだ_____いいですよ。",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "までに",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is ほうが. V-た + ほうがいい gives advice."
+      },
+      {
+        "id": "opt_2",
+        "text": "ようで",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is ほうが. V-た + ほうがいい gives advice."
+      },
+      {
+        "id": "opt_3",
+        "text": "ほうが",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "よりで",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is ほうが. V-た + ほうがいい gives advice."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "V-た + ほうがいい gives advice.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_8_105"
+  },
+  {
+    "id": "item_review_9_106",
+    "lesson_id": "lesson_9_adjectives",
+    "concept_id": "i_adj_conjugation",
+    "primary_error_category": "adjective_conjugation",
+    "question_type": "mcq",
+    "prompt": "昨日はとても_____です。(It was very cold yesterday.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "寒い",
+        "error_category": "adjective_conjugation",
+        "why_wrong": "The correct choice is 寒かった. Change final い to かった for the affirmative past."
+      },
+      {
+        "id": "opt_2",
+        "text": "寒く",
+        "error_category": "adjective_conjugation",
+        "why_wrong": "The correct choice is 寒かった. Change final い to かった for the affirmative past."
+      },
+      {
+        "id": "opt_3",
+        "text": "寒くない",
+        "error_category": "adjective_conjugation",
+        "why_wrong": "The correct choice is 寒かった. Change final い to かった for the affirmative past."
+      },
+      {
+        "id": "opt_4",
+        "text": "寒かった",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "Change final い to かった for the affirmative past.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_9_106"
+  },
+  {
+    "id": "item_review_9_107",
+    "lesson_id": "lesson_9_adjectives",
+    "concept_id": "i_adj_conjugation",
+    "primary_error_category": "adjective_conjugation",
+    "question_type": "mcq",
+    "prompt": "今日は_____です。(It is not hot today.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "暑くない",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "暑い",
+        "error_category": "adjective_conjugation",
+        "why_wrong": "The correct choice is 暑くない. An い-adjective forms the nonpast negative with くない."
+      },
+      {
+        "id": "opt_3",
+        "text": "暑かった",
+        "error_category": "adjective_conjugation",
+        "why_wrong": "The correct choice is 暑くない. An い-adjective forms the nonpast negative with くない."
+      },
+      {
+        "id": "opt_4",
+        "text": "暑いじゃない",
+        "error_category": "adjective_conjugation",
+        "why_wrong": "The correct choice is 暑くない. An い-adjective forms the nonpast negative with くない."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "An い-adjective forms the nonpast negative with くない.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_9_107"
+  },
+  {
+    "id": "item_review_9_108",
+    "lesson_id": "lesson_9_adjectives",
+    "concept_id": "na_adj_conjugation",
+    "primary_error_category": "adjective_conjugation",
+    "question_type": "mcq",
+    "prompt": "ここは静か_____。(This place isn't quiet. Use the formal polite negative.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "くないです",
+        "error_category": "adjective_conjugation",
+        "why_wrong": "The correct choice is ではありません. A な-adjective takes ではありません in the formal polite negative."
+      },
+      {
+        "id": "opt_2",
+        "text": "ではありません",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "くありません",
+        "error_category": "adjective_conjugation",
+        "why_wrong": "The correct choice is ではありません. A な-adjective takes ではありません in the formal polite negative."
+      },
+      {
+        "id": "opt_4",
+        "text": "いです",
+        "error_category": "adjective_conjugation",
+        "why_wrong": "The correct choice is ではありません. A な-adjective takes ではありません in the formal polite negative."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "A な-adjective takes ではありません in the formal polite negative.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_9_108"
+  },
+  {
+    "id": "item_review_9_109",
+    "lesson_id": "lesson_9_adjectives",
+    "concept_id": "na_adj_conjugation",
+    "primary_error_category": "adjective_conjugation",
+    "question_type": "mcq",
+    "prompt": "これは便利_____道具です。",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "く",
+        "error_category": "adjective_conjugation",
+        "why_wrong": "The correct choice is な. A な-adjective takes な when directly modifying a noun."
+      },
+      {
+        "id": "opt_2",
+        "text": "に",
+        "error_category": "adjective_conjugation",
+        "why_wrong": "The correct choice is な. A な-adjective takes な when directly modifying a noun."
+      },
+      {
+        "id": "opt_3",
+        "text": "で",
+        "error_category": "adjective_conjugation",
+        "why_wrong": "The correct choice is な. A な-adjective takes な when directly modifying a noun."
+      },
+      {
+        "id": "opt_4",
+        "text": "な",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "A な-adjective takes な when directly modifying a noun.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_9_109"
+  },
+  {
+    "id": "item_review_10_110",
+    "lesson_id": "lesson_10_comparisons",
+    "concept_id": "comparison_hou_ga_yori",
+    "primary_error_category": "particle",
+    "question_type": "mcq",
+    "prompt": "電車はバス_____速いです。(Trains are faster than buses.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "より",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "しか",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is より. より marks the standard used for comparison."
+      },
+      {
+        "id": "opt_3",
+        "text": "まで",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is より. より marks the standard used for comparison."
+      },
+      {
+        "id": "opt_4",
+        "text": "ごろ",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is より. より marks the standard used for comparison."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "より marks the standard used for comparison.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_10_110"
+  },
+  {
+    "id": "item_review_10_111",
+    "lesson_id": "lesson_10_comparisons",
+    "concept_id": "comparison_dochira",
+    "primary_error_category": "word_order",
+    "question_type": "mcq",
+    "prompt": "紅茶とコーヒーと_____が好きですか。(Which of the two do you like better?)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "いくつ",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is どちら. どちら asks which of two alternatives is preferred."
+      },
+      {
+        "id": "opt_2",
+        "text": "どちら",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "どこ",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is どちら. どちら asks which of two alternatives is preferred."
+      },
+      {
+        "id": "opt_4",
+        "text": "いつ",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is どちら. どちら asks which of two alternatives is preferred."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "どちら asks which of two alternatives is preferred.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_10_111"
+  },
+  {
+    "id": "item_review_10_112",
+    "lesson_id": "lesson_10_comparisons",
+    "concept_id": "comparison_hou_ga_yori",
+    "primary_error_category": "word_order",
+    "question_type": "mcq",
+    "prompt": "Choose the sentence meaning 'This bag is lighter than that bag.'",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "このかばんとあのかばんは同じ重さです。",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is このかばんのほうがあのかばんより軽いです。. このかばんのほうが identifies this bag as having the greater degree of lightness."
+      },
+      {
+        "id": "opt_2",
+        "text": "このかばんのほうがあのかばんより重いです。",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is このかばんのほうがあのかばんより軽いです。. このかばんのほうが identifies this bag as having the greater degree of lightness."
+      },
+      {
+        "id": "opt_3",
+        "text": "このかばんのほうがあのかばんより軽いです。",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "あのかばんのほうがこのかばんより軽いです。",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is このかばんのほうがあのかばんより軽いです。. このかばんのほうが identifies this bag as having the greater degree of lightness."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "このかばんのほうが identifies this bag as having the greater degree of lightness.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_10_112"
+  },
+  {
+    "id": "item_review_2_113",
+    "lesson_id": "lesson_2_particles_o_ni_he_de",
+    "concept_id": "particle_de",
+    "primary_error_category": "particle",
+    "question_type": "mcq",
+    "prompt": "学校_____給食を食べます。(I eat lunch at school.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "で",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_2",
+        "text": "に",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is で. で marks where an action takes place."
+      },
+      {
+        "id": "opt_3",
+        "text": "と",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is で. で marks where an action takes place."
+      },
+      {
+        "id": "opt_4",
+        "text": "へ",
+        "error_category": "particle",
+        "why_wrong": "The correct choice is で. で marks where an action takes place."
+      }
+    ],
+    "correct_option_id": "opt_1",
+    "explanation": "で marks where an action takes place.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_2_113"
+  },
+  {
+    "id": "item_review_3_114",
+    "lesson_id": "lesson_3_particles_more",
+    "concept_id": "particle_ne_yo",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "「今日は寒いです_____。」「ええ、寒いですね。」",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "しか",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is ね. ね invites agreement between speakers."
+      },
+      {
+        "id": "opt_2",
+        "text": "ね",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "を",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is ね. ね invites agreement between speakers."
+      },
+      {
+        "id": "opt_4",
+        "text": "で",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is ね. ね invites agreement between speakers."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "ね invites agreement between speakers.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_3_114"
+  },
+  {
+    "id": "item_review_5_115",
+    "lesson_id": "lesson_5_verb_forms",
+    "concept_id": "verb_masu_forms",
+    "primary_error_category": "politeness",
+    "question_type": "mcq",
+    "prompt": "Which answer politely says 'No, I don't drink coffee'?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "いいえ、飲みました。",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is いいえ、飲みません。. 飲みません is the polite nonpast negative."
+      },
+      {
+        "id": "opt_2",
+        "text": "はい、飲みます。",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is いいえ、飲みません。. 飲みません is the polite nonpast negative."
+      },
+      {
+        "id": "opt_3",
+        "text": "いいえ、飲みません。",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "いいえ、飲まない。",
+        "error_category": "politeness",
+        "why_wrong": "The correct choice is いいえ、飲みません。. 飲みません is the polite nonpast negative."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "飲みません is the polite nonpast negative.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_5_115"
+  },
+  {
+    "id": "item_review_7_116",
+    "lesson_id": "lesson_7_verb_patterns_active",
+    "concept_id": "pattern_te_imasu",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "大阪に住んで_____。(I live in Osaka.)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "みます",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is います. 住んでいます expresses a continuing state."
+      },
+      {
+        "id": "opt_2",
+        "text": "ください",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is います. 住んでいます expresses a continuing state."
+      },
+      {
+        "id": "opt_3",
+        "text": "からです",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is います. 住んでいます expresses a continuing state."
+      },
+      {
+        "id": "opt_4",
+        "text": "います",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "住んでいます expresses a continuing state.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_7_116"
+  },
+  {
+    "id": "item_review_7_117",
+    "lesson_id": "lesson_7_verb_patterns_active",
+    "concept_id": "pattern_mashou_mashouka",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "「その箱は重いですね。」 Choose an offer to carry it.",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "持ったですか。",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 持ちましょうか。. ましょうか can offer to do something for another person."
+      },
+      {
+        "id": "opt_2",
+        "text": "持ちましょうか。",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_3",
+        "text": "持ちませんでした。",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 持ちましょうか。. ましょうか can offer to do something for another person."
+      },
+      {
+        "id": "opt_4",
+        "text": "持ちましょうでした。",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 持ちましょうか。. ましょうか can offer to do something for another person."
+      }
+    ],
+    "correct_option_id": "opt_2",
+    "explanation": "ましょうか can offer to do something for another person.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_7_117"
+  },
+  {
+    "id": "item_review_9_118",
+    "lesson_id": "lesson_9_adjectives",
+    "concept_id": "i_adj_conjugation",
+    "primary_error_category": "word_order",
+    "question_type": "mcq",
+    "prompt": "Choose the phrase meaning 'a big house'.",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "大きく家",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is 大きい家. An い-adjective in its attributive form directly precedes the noun."
+      },
+      {
+        "id": "opt_2",
+        "text": "大きいです家",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is 大きい家. An い-adjective in its attributive form directly precedes the noun."
+      },
+      {
+        "id": "opt_3",
+        "text": "大きい家",
+        "error_category": null,
+        "why_wrong": null
+      },
+      {
+        "id": "opt_4",
+        "text": "大きいの家",
+        "error_category": "word_order",
+        "why_wrong": "The correct choice is 大きい家. An い-adjective in its attributive form directly precedes the noun."
+      }
+    ],
+    "correct_option_id": "opt_3",
+    "explanation": "An い-adjective in its attributive form directly precedes the noun.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_9_118"
+  },
+  {
+    "id": "item_review_10_119",
+    "lesson_id": "lesson_10_comparisons",
+    "concept_id": "comparison_dochira",
+    "primary_error_category": "sentence_patterns",
+    "question_type": "mcq",
+    "prompt": "「犬とねことどちらが好きですか。」 Choose the answer 'I like dogs better.'",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "ねこのほうが好きです。",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 犬のほうが好きです。. 犬のほうが picks dogs as the preferred alternative."
+      },
+      {
+        "id": "opt_2",
+        "text": "犬はどこですか。",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 犬のほうが好きです。. 犬のほうが picks dogs as the preferred alternative."
+      },
+      {
+        "id": "opt_3",
+        "text": "犬もねこもいません。",
+        "error_category": "sentence_patterns",
+        "why_wrong": "The correct choice is 犬のほうが好きです。. 犬のほうが picks dogs as the preferred alternative."
+      },
+      {
+        "id": "opt_4",
+        "text": "犬のほうが好きです。",
+        "error_category": null,
+        "why_wrong": null
+      }
+    ],
+    "correct_option_id": "opt_4",
+    "explanation": "犬のほうが picks dogs as the preferred alternative.",
+    "est_seconds": 30,
+    "template_id": "tpl_item_review_10_119"
+  }
+]

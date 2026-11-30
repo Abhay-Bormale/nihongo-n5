@@ -1,0 +1,480 @@
+1|topic|particle_wa_ga|particle|は|を|に|で|は marks the topic in a statement about what something is.
+昼ごはん_____おにぎりです。(As for lunch, it's rice balls.)
+今日_____日曜日です。(As for today, it's Sunday.)
+私の仕事_____通訳です。(As for my job, I'm an interpreter.)
+会議_____明日です。(As for the meeting, it's tomorrow.)
+あの人_____父です。(As for that person, he's my father.)
+1|subject|particle_wa_ga|particle|が|を|に|で|が marks the person or thing being identified as the subject.
+だれ_____窓を開けましたか。
+どのバス_____空港へ行きますか。
+何_____落ちましたか。
+どの犬_____一番小さいですか。
+どの電車_____先に来ますか。
+
+2|object|particle_o|particle|を|が|へ|と|を marks the direct object of the action.
+母は新聞_____読みます。
+昼にパン_____食べました。
+妹は手紙_____書きました。
+毎朝、音楽_____聞きます。
+土曜日に部屋_____掃除します。
+2|site|particle_de|particle|で|を|へ|と|で marks the location where the action happens.
+公園_____テニスをします。
+食堂_____昼ごはんを食べます。
+家_____日本語を勉強します。
+デパート_____くつを買いました。
+台所_____料理をしました。
+
+3|companion|particle_to|particle|と|の|を|まで|と marks who does the activity together with the subject.
+妹_____いっしょに歌いました。
+父_____いっしょに料理をします。
+友だち_____いっしょに泳ぎます。
+兄_____いっしょに映画を見ます。
+先生_____いっしょに駅まで歩きました。
+3|endpoint|particle_kara_made|particle|まで|から|より|を|まで marks the endpoint of the range that starts at から.
+八時から五時_____働きます。
+月曜日から金曜日_____授業があります。
+ここから駅_____歩きます。
+一時から二時_____昼休みです。
+五月から七月_____ここにいます。
+
+4|past_noun|copula_desu_forms|politeness|でした|です|ました|ではありません|でした is the polite affirmative past after a noun.
+昨日は私の誕生日_____。(Yesterday was my birthday.)
+先月の旅行は雨_____。(It was rainy on last month's trip.)
+先週の金曜日は休み_____。(Last Friday was a day off.)
+父は昔、先生_____。(My father was a teacher.)
+昨日の夕食はカレー_____。(Last night's dinner was curry.)
+4|animate|existence_arimasu_imasu|verb_conjugation|います|あります|します|です|います expresses the existence or presence of a person or animal.
+教室に先生が_____。(The teacher is in the classroom.)
+木の下にねこが_____。(There is a cat under the tree.)
+池に魚が_____。(There are fish in the pond.)
+入口に友だちが_____。(My friend is at the entrance.)
+公園に子どもが_____。(There are children in the park.)
+
+5|past_negative|verb_masu_forms|verb_conjugation|ませんでした|ません|ました|ます|The stem plus ませんでした is the polite past negative.
+昨日は朝ごはんを食べ_____。(I did not eat breakfast yesterday.)
+昨夜はテレビを見_____。(I did not watch TV last night.)
+きのう図書館へ行き_____。(I did not go to the library yesterday.)
+今朝はコーヒーを飲み_____。(I did not drink coffee this morning.)
+先週は日本語を勉強し_____。(I did not study Japanese last week.)
+5|habit|verb_masu_forms|politeness|ます|た|ました|ませんでした|ます is the polite affirmative nonpast form used for routines.
+毎朝、六時に起き_____。(I get up at six every morning.)
+毎週土曜日に泳ぎ_____。(I swim every Saturday.)
+毎晩、本を読み_____。(I read every evening.)
+毎日バスで会社へ行き_____。(I go to work by bus every day.)
+毎晩、九時に寝_____。(I go to bed at nine every evening.)
+
+6|stop_te|verb_te_form|verb_conjugation|って|いて|んで|して|Godan verbs ending in う, つ, or る such as these take って in the て-form.
+ちょっと待_____ください。(Please wait a moment.)
+これを買_____ください。(Please buy this.)
+荷物を持_____ください。(Please carry the luggage.)
+いすに座_____ください。(Please sit in the chair.)
+昼ごはんを作_____ください。(Please make lunch.)
+6|nasal_te|pattern_te_kudasai|politeness|んで|って|いて|して|Godan verbs ending in む, ぶ, or ぬ take んで before ください.
+この本を読_____ください。
+水を飲_____ください。
+ここで遊_____ください。
+好きな色を選_____ください。
+この箱を運_____ください。
+
+7|ongoing|pattern_te_imasu|verb_conjugation|います|あります|ください|しましょう|A て-form plus います can describe an action in progress.
+今、父は料理をして_____。(Father is cooking now.)
+今、妹は電話で話して_____。(My sister is talking on the phone now.)
+今、兄は新聞を読んで_____。(My brother is reading the paper now.)
+外では雪が降って_____。(It is snowing outside.)
+今、子どもたちは遊んで_____。(The children are playing now.)
+7|want|pattern_tai_desu|sentence_patterns|たい|ます|ほしい|ながら|Attach たい to the verb stem to say what you want to do.
+新しい自転車を買い_____です。
+夏に海で泳ぎ_____です。
+今夜は早く寝_____です。
+おいしい魚を食べ_____です。
+東京で友だちに会い_____です。
+
+8|simultaneous|pattern_nagara|verb_conjugation|ながら|までに|しか|より|The verb stem plus ながら expresses an action done alongside the main action.
+音楽を聞き_____、料理をします。(I cook while listening to music.)
+テレビを見_____、ごはんを食べます。(I eat while watching TV.)
+歌い_____、歩きました。(I walked while singing.)
+お茶を飲み_____、新聞を読みます。(I read the newspaper while drinking tea.)
+辞書を使い_____、手紙を書きます。(I write the letter while using a dictionary.)
+8|reason|pattern_kara_reason|particle|から|まで|より|しか|から after the first clause gives the reason for the second clause.
+暑いです_____、窓を開けます。(I'll open the window because it is hot.)
+おなかがすきました_____、パンを食べます。(I'll eat bread because I'm hungry.)
+時間がありません_____、タクシーで行きます。(I'll go by taxi because I don't have time.)
+雨です_____、かさを持っていきます。(I'll take an umbrella because it is raining.)
+静かです_____、ここで勉強します。(I'll study here because it is quiet.)
+
+9|i_past|i_adj_conjugation|adjective_conjugation|かった|くて|い|くない|Replace final い with かった for the affirmative past.
+昨日は暑_____です。(It was hot yesterday.)
+去年の冬は寒_____です。(Last winter was cold.)
+この映画はおもしろ_____です。(This movie was interesting.)
+そのケーキは甘_____です。(That cake was sweet.)
+試験は難し_____です。(The test was difficult.)
+9|na_modifier|na_adj_conjugation|adjective_conjugation|な|く|い|に|A な-adjective needs な directly before the noun it modifies.
+きれい_____花を買いました。
+有名_____店に行きます。
+静か_____場所を探しています。
+便利_____道具を使います。
+元気_____子どもが多いです。
+
+10|standard|comparison_hou_ga_yori|particle|より|で|まで|しか|より marks the reference point in a direct comparison.
+犬はねこ_____大きいです。(Dogs are bigger than cats.)
+今日は昨日_____暖かいです。
+この道はあの道_____短いです。
+新幹線はバス_____速いです。
+このシャツはあのシャツ_____安いです。
+10|which_two|comparison_dochira|word_order|どちら|どこ|いつ|いくつ|どちら asks which of two named alternatives.
+朝と夜と_____が静かですか。
+電車とバスと_____が速いですか。
+日本語と英語と_____が難しいですか。
+牛乳とジュースと_____が好きですか。
+山と海と_____が好きですか。
+
+11|near_noun|demonstratives|word_order|この|これ|ここ|どこ|この means this and goes directly before a noun.
+_____時計はいくらですか。(How much is this watch here?)
+_____ペンを使ってください。(Please use this pen here.)
+_____写真はきれいです。(This photo here is lovely.)
+_____本を読みます。(I will read this book here.)
+_____部屋は広いです。(This room here is spacious.)
+11|where|demonstratives|word_order|どこ|どれ|どの|だれ|どこ asks where a place is.
+銀行は_____ですか。(Where is the bank?)
+教室は_____ですか。(Where is the classroom?)
+バス停は_____ですか。(Where is the bus stop?)
+郵便局は_____ですか。(Where is the post office?)
+入口は_____ですか。(Where is the entrance?)
+
+12|when|question_words|word_order|いつ|だれ|どれ|いくら|いつ asks when something happens.
+_____国へ帰りますか。(When will you go back to your country?)
+_____ひまですか。(When are you free?)
+_____試験がありますか。(When is the exam?)
+_____日本に来ましたか。(When did you come to Japan?)
+_____買い物に行きますか。(When will you go shopping?)
+12|why|question_words|word_order|どうして|だれ|どこ|いくつ|どうして asks for a reason.
+_____学校を休みましたか。(Why did you miss school?)
+_____窓を閉めましたか。(Why did you close the window?)
+_____電車で行きますか。(Why are you going by train?)
+_____牛乳を買いませんでしたか。(Why didn't you buy milk?)
+_____今朝早く起きましたか。(Why did you get up early?)
+
+13|landmark|location_words|particle|の|を|へ|が|の connects a landmark to a relative position.
+かばん_____中に財布があります。
+学校_____隣に公園があります。
+いす_____下にくつがあります。
+家_____前に車があります。
+店_____近くに駅があります。
+13|location|location_words|particle|に|で|を|へ|に marks where a person or thing is present.
+ベッドの下_____ねこがいます。
+冷蔵庫の中_____牛乳があります。
+学校の前_____バスがあります。
+本屋の隣_____花屋があります。
+机の上_____時計があります。
+
+14|clock_exact|time_frequency|particle|に|へ|を|と|Use に after an exact clock time to mark when something happens.
+午前八時_____授業が始まります。
+午後六時_____友だちに会います。
+毎晩十時_____寝ます。
+毎朝七時半_____家を出ます。
+三時_____授業が終わります。
+14|clock_approx|time_frequency|particle|ごろ|ずつ|しか|ながら|ごろ after a clock time means around that time.
+十時_____来てください。(Please come around ten.)
+七時_____朝ごはんを食べます。(I eat breakfast around seven.)
+四時_____終わりました。(It ended around four.)
+九時_____家に帰ります。(I get home around nine.)
+五時半_____店を出ました。(I left the shop around 5:30.)
+
+15|flat|quantifiers|quantities|枚|人|匹|歳|枚 counts flat objects such as tickets, sheets, and photos.
+紙を五_____ください。
+写真を三_____撮りました。
+切手を四_____買いました。
+シャツを二_____洗いました。
+入場券を二_____買います。
+15|animal|quantifiers|quantities|匹|枚|歳|冊|匹 counts small animals, including cats, dogs, and fish.
+犬が三_____います。
+ねこを二_____飼っています。
+池に魚が五_____います。
+子犬が一_____います。
+水そうに金魚が四_____います。
+
+16|like|choice_preference|sentence_patterns|が|を|で|へ|Use Nが好きです to name the thing someone likes.
+弟は野球_____好きです。
+私は温かいお茶_____好きです。
+母は花_____好きです。
+妹は犬_____好きです。
+友だちは料理_____好きです。
+16|choose|choice_preference|sentence_patterns|に|が|で|から|Nにします states the option someone chooses.
+飲み物は水_____します。(I'll choose water.)
+私はこの色_____します。(I'll choose this color.)
+昼ごはんはそば_____します。(I'll have soba for lunch.)
+サイズは大きいほう_____します。(I'll choose the larger size.)
+デザートはアイスクリーム_____します。(I'll have ice cream for dessert.)
+
+17|nonpast_negative|plain_forms|verb_conjugation|ない|なかった|た|て|For these verb stems, add ない to make the plain nonpast negative.
+私は毎朝テレビを見_____。(I do not watch TV in the morning. Use plain form.)
+今日は肉を食べ_____。(I won't eat meat today. Use plain form.)
+明日は早く起き_____。(I won't get up early tomorrow. Use plain form.)
+友だちは帽子をかぶら_____。(My friend does not wear a hat. Use plain form.)
+今日は雨が降ら_____。(It won't rain today. Use plain form.)
+17|past_negative|plain_forms|verb_conjugation|なかった|ない|た|なく|Replace the い of ない with かった for the plain past negative.
+昨日は泳が_____。(I didn't swim yesterday. Use plain form.)
+昨夜は電話し_____。(I didn't call last night. Use plain form.)
+今朝は手紙を書か_____。(I didn't write a letter this morning. Use plain form.)
+先週は休ま_____。(I didn't take a break last week. Use plain form.)
+昨日はシャツを買わ_____。(I didn't buy a shirt yesterday. Use plain form.)
+
+18|past_stop|ta_form|verb_conjugation|った|って|いた|んだ|Godan verbs ending in う, つ, or る such as these take った in the plain affirmative past.
+昨日、新しいくつを買_____。(I bought new shoes yesterday. Use plain past.)
+駅で友だちを待_____。(I waited for a friend. Use plain past.)
+バスに乗_____。(I took the bus. Use plain past.)
+昨日、家で歌_____。(I sang at home yesterday. Use plain past.)
+授業でこのペンを使_____。(I used this pen in class. Use plain past.)
+18|past_nasal|ta_form|verb_conjugation|んだ|んで|った|いた|Godan verbs ending in む, ぶ, or ぬ take んだ in the plain affirmative past.
+昨日は公園で遊_____。(I played at the park yesterday. Use plain past.)
+朝、水を飲_____。(I drank water in the morning. Use plain past.)
+赤いかばんを選_____。(I picked the red bag. Use plain past.)
+友だちを呼_____。(I called my friend over. Use plain past.)
+机を部屋に運_____。(I carried the desk into the room. Use plain past.)
+
+19|permission|permission_rules|sentence_patterns|もいい|はいけない|からいい|までいい|Use て-form plus もいいですか to ask permission.
+このペンを借りて_____ですか。(May I borrow this pen?)
+ここで待って_____ですか。(May I wait here?)
+写真を撮って_____ですか。(May I take a photo?)
+窓を開けて_____ですか。(May I open the window?)
+今、入って_____ですか。(May I come in now?)
+19|prohibition|permission_rules|sentence_patterns|はいけません|もいいです|ください|からです|Use て-form plus はいけません to forbid the action.
+ここに車を止めて_____。(You must not park here.)
+試験中に話して_____。(You must not talk during the exam.)
+ここで泳いで_____。(You must not swim here.)
+この水を飲んで_____。(You must not drink this water.)
+この犬にさわって_____。(You must not touch this dog.)
+
+20|after|actions_in_order|sentence_patterns|から|まで|しか|より|てから places the second action after the first one.
+シャワーを浴びて_____、寝ます。(I will go to bed after taking a shower.)
+宿題をして_____、遊びます。(I will play after doing homework.)
+お茶を飲んで_____、出かけます。(I will go out after drinking tea.)
+本を読んで_____、友だちに電話します。(I will call my friend after reading.)
+箱を開けて_____、中を見ました。(I looked inside after opening the box.)
+20|listing|actions_in_order|sentence_patterns|たり|たから|たまで|ては|The た-form plus り is used for representative actions in a list.
+休みの日は絵を見_____、写真を撮ったりします。
+土曜日はパンを食べ_____、お茶を飲んだりします。
+休みには海へ行っ_____、山に登ったりします。
+夜はテレビを見_____、音楽を聞いたりします。
+旅行では歌を聞い_____、絵を描いたりしました。
+
+21|invite|invitations_offers|politeness|ませんか|ません|ました|ませんでした|The polite negative plus か is used to invite someone to join you.
+いっしょに公園へ行き_____。(Would you like to go to the park together?)
+今夜いっしょにピザを食べ_____。(Would you like to eat pizza together tonight?)
+今度いっしょに泳ぎ_____。(Would you like to go swimming together sometime?)
+土曜日にいっしょに勉強し_____。(Would you like to study with me on Saturday?)
+あとでコーヒーを飲み_____。(Would you like to have coffee later?)
+21|offer|invitations_offers|politeness|ましょうか|ましたか|ませんでした|ましょうでした|ましょうか offers to do something for the other person.
+窓を開け_____。(Shall I open the window for you?)
+駅まで送り_____。(Shall I take you to the station?)
+手伝い_____。(Shall I help you?)
+ドアを閉め_____。(Shall I close the door?)
+写真を撮り_____。(Shall I take a photo for you?)
+
+22|trip_purpose|purpose_movement|sentence_patterns|に|を|で|まで|The verb stem followed by に and a movement verb expresses the purpose of the trip.
+デパートに服を買い_____行きます。(I will go to buy clothes.)
+食堂へ昼ごはんを食べ_____行きます。(I will go to eat lunch.)
+友だちがうちへ遊び_____来ます。(A friend will come to visit.)
+公園へ花を見_____行きました。(I went to see the flowers.)
+映画館へ映画を見_____行きます。(I will go to watch a movie.)
+22|destination|purpose_movement|particle|へ|と|を|が|へ marks the destination while stem plus に marks why you go there.
+市場_____野菜を買いに行きます。
+駅_____母を迎えに行きます。
+図書館_____本を返しに行きます。
+海_____泳ぎに行きます。
+病院_____友だちに会いに行きます。
+
+23|ability|ability_experience|sentence_patterns|ができます|がいました|をしました|があります|Dictionary form plus ことができます expresses ability or possibility.
+私はピアノを弾くこと_____。(I can play the piano.)
+ここで写真を撮ること_____。(You can take photos here.)
+兄は英語を話すこと_____。(My brother can speak English.)
+この店で切手を買うこと_____。(You can buy stamps at this shop.)
+妹は漢字を書くこと_____。(My sister can write kanji.)
+23|experience|ability_experience|sentence_patterns|ことがあります|ことができます|ところです|つもりです|Past plain form plus ことがあります means having done something before.
+沖縄へ行った_____。(I have been to Okinawa.)
+納豆を食べた_____。(I have eaten natto before.)
+馬に乗った_____。(I have ridden a horse.)
+その映画を見た_____。(I have seen that movie before.)
+日本で働いた_____。(I have worked in Japan before.)
+
+24|past_modifier|noun_modifiers|word_order|た|ます|て|たの|The plain past modifier directly precedes the noun it describes.
+昨日食べ_____ケーキはおいしかったです。
+今朝見_____映画は短かったです。
+去年建て_____家は白いです。
+友だちがくれ_____花はきれいです。
+昨日借り_____本を返します。
+24|owner|noun_modifiers|word_order|の|を|へ|で|の places the owner or affiliation before the noun it modifies.
+これは弟_____かさです。(This is my younger brother's umbrella.)
+あれは父_____車です。(That is my father's car.)
+会社_____電話番号を教えてください。(Please tell me the company's phone number.)
+私は母_____自転車を使います。(I will use my mother's bicycle.)
+先生_____名前を書いてください。(Please write the teacher's name.)
+
+25|before|time_clauses|sentence_patterns|る|た|よう|て|The dictionary form of these verbs ends in る and goes before 前に.
+出かけ_____前に、窓を閉めます。
+寝_____前に、歯をみがきます。
+電車に乗_____前に、切符を買います。
+家を出_____前に、朝ごはんを食べます。
+昼ごはんを食べ_____前に、手を洗います。
+25|when_noun|time_clauses|sentence_patterns|の|な|で|が|Put の between a noun and とき to describe a time or circumstance.
+学生_____とき、この店で働きました。
+雨_____ときは、バスで学校へ行きます。
+休み_____ときは、よく映画を見ます。
+高校生_____とき、初めて飛行機に乗りました。
+地震_____ときは、机の下に入ってください。
+
+26|quote_particle|quoting|sentence_patterns|と|が|で|へ|と marks the quoted speech or thought.
+母は明日来る_____言いました。
+明日は晴れる_____思います。
+「またね」_____言いました。
+先生は今日は休みだ_____言いました。
+この本はおもしろい_____思います。
+26|copula_quote|quoting|sentence_patterns|だ|な|に|く|An affirmative plain noun or な-adjective predicate takes だ before と.
+妹はあの人が先生_____と思っています。
+駅の近くの店は便利_____と思います。
+父はこの部屋が静か_____と言いました。
+明日は休み_____と思います。
+この町は安全_____と言いました。
+
+27|from_perspective|giving_receiving|word_order|もらいました|あげました|くれました|送りました|The subject is the recipient with もらう; から marks the giver.
+私は友だちから写真を_____。(I received a photo from a friend.)
+姉は先生から本を_____。(My older sister received a book from her teacher.)
+私は父から時計を_____。(I received a watch from my father.)
+弟は友だちから手紙を_____。(My younger brother received a letter from a friend.)
+私は叔母からかばんを_____。(I received a bag from my aunt.)
+27|toward_speaker|giving_receiving|word_order|くれました|もらいました|あげました|売りました|くれる describes something given to the speaker or their group.
+先生が私にノートを_____。(The teacher gave me a notebook.)
+友だちが私に鉛筆を_____。(My friend gave me a pencil.)
+父が私に花を_____。(My father gave me flowers.)
+祖母が私にお菓子を_____。(My grandmother gave me sweets.)
+兄が私に地図を_____。(My older brother gave me a map.)
+
+28|link_i|adjective_links|adjective_conjugation|くて|いで|いて|にて|Replace the final い with くて to connect an い-adjective to the next description.
+このりんごは甘_____、おいしいです。
+部屋は広_____、明るいです。
+このかばんは軽_____、使いやすいです。
+この道は長_____、暗いです。
+お茶は熱_____、おいしいです。
+28|manner_na|adjective_links|adjective_conjugation|に|な|の|い|Add に to the な-adjective to describe how the action is done.
+図書館では静か_____話してください。
+名前をていねい_____書いてください。
+テーブルをきれい_____ふいてください。
+道具を大切_____使ってください。
+質問に正確_____答えてください。
+
+29|only_negative|degrees_limits|quantities|しか|も|だけ|より|しか combines with a negative verb to mean only in these contexts.
+財布には十円_____ありません。(There is only ten yen in my wallet.)
+今日は一時間_____勉強しませんでした。(I studied for only an hour today.)
+注文したピザを一切れ_____食べませんでした。(I ate only one slice.)
+今朝は一ページ_____読みませんでした。(I read only one page this morning.)
+この店では水_____買いませんでした。(I bought only water at this shop.)
+29|superlative|degrees_limits|quantities|一番|少し|もう|だいたい|一番 expresses the highest degree within a group.
+このクラスで田中さんが_____背が高いです。(Tanaka is the tallest in this class.)
+この店でこの本が_____安いです。(This is the cheapest book in this shop.)
+三つの中でどれが_____重いですか。(Which of the three is the heaviest?)
+この町であの公園が_____大きいです。(That park is the biggest in this town.)
+この四つの中で、どのかばんが_____軽いですか。(Which of these four bags is the lightest?)
+
+30|contrast|connectors|sentence_patterns|でも|だから|それから|たとえば|でも introduces a contrast with the first sentence.
+その店は遠いです。_____、よく行きます。(It is far away, but I often go.)
+外は寒いです。_____、部屋は暖かいです。(Outside is cold, but the room is warm.)
+このくつはきれいです。_____、少し小さいです。(These shoes look good, but they are slightly small.)
+漢字は難しいです。_____、おもしろいです。(Kanji is difficult, but it is interesting.)
+いい天気です。_____、外へ行きません。(The weather is nice, but I will not go out.)
+30|cause|connectors|sentence_patterns|だから|でも|それとも|たとえば|だから introduces an action or conclusion prompted by the first statement.
+明日は早いです。_____、今夜は早く寝ます。(I have an early start tomorrow, so I'll go to bed early.)
+雨です。_____、かさを持っていきます。(It's raining, so I'll take an umbrella.)
+今日は店が休みです。_____、明日行きます。(The shop is closed today, so I'll go tomorrow.)
+電車がありません。_____、歩いて帰ります。(There is no train, so I'll walk home.)
+おなかがすきました。_____、何か食べます。(I'm hungry, so I'll eat something.)
+
+31|already|frequency_change|sentence_patterns|もう|まだ|これから|たぶん|もう with a past verb shows that the action already happened.
+_____夕食を食べました。(I have already had dinner.)
+その本は_____読みました。(I have already read that book.)
+宿題は_____出しました。(I already turned in the homework.)
+切符は_____買いました。(I already bought the ticket.)
+旅行の準備は_____しました。(I've already prepared for the trip.)
+31|not_yet|frequency_change|sentence_patterns|まだ|もう|いつも|とても|まだ with the negative predicate means not yet.
+荷物は_____来ていません。(The package hasn't arrived yet.)
+母は_____帰っていません。(Mother hasn't come home yet.)
+宿題は_____していません。(I haven't done the homework yet.)
+映画は_____始まっていません。(The movie hasn't started yet.)
+その人には_____会っていません。(I haven't met that person yet.)
+
+32|dont|negative_requests|politeness|ないで|なくて|なかった|ない|Use the ない-form plus でください to politely ask someone to avoid doing something.
+ここに車を止め_____ください。
+この箱を開け_____ください。
+ここでたばこを吸わ_____ください。
+このドアから入ら_____ください。
+授業中に電話を使わ_____ください。
+32|negative_advice|negative_requests|politeness|ないほう|たほう|てから|ながら|The ない-form plus ほうがいい advises against an action.
+夜はコーヒーを飲ま_____がいいです。(It's better not to drink coffee at night.)
+今日は出かけ_____がいいです。(It's better not to go out today.)
+その水は飲ま_____がいいです。(You had better not drink that water.)
+熱があるときは泳が_____がいいです。(If you have a fever, it's better not to swim.)
+その道は通ら_____がいいです。(It's better not to take that road.)
+
+33|locative_chunk|sentence_composition|word_order|学校で|学校を|学校が|で学校|The place of an action forms a phrase with で after the place noun.
+_____日本語を勉強します。(I study Japanese at school.)
+_____先生と話しました。(I spoke to my teacher at school.)
+_____友だちと昼ごはんを食べます。(I eat lunch with my friends at school.)
+_____写真を撮りました。(I took photos at school.)
+_____本を読みました。(I read a book at school.)
+33|time_chunk|sentence_composition|word_order|午後三時に|に午後三時|午後三時を|午後三時で|The time expression comes before its particle に.
+_____図書館で会いましょう。(Let's meet at the library at 3 p.m.)
+_____授業が始まります。(Class starts at 3 p.m.)
+_____バスが来ます。(The bus comes at 3 p.m.)
+_____友だちに電話しました。(I called my friend at 3 p.m.)
+_____子どもが帰ってきます。(The children come home at 3 p.m.)
+
+34|method|method_suffix|sentence_patterns|方|こと|ながら|だけ|Attach 方 to the verb stem to form a noun meaning way of doing something.
+この機械の使い_____を教えてください。(Show me how to use this machine.)
+この漢字の書き_____を説明します。(I'll explain how to write this kanji.)
+このお茶の飲み_____を教えてください。(Tell me how to drink this tea.)
+駅までの行き_____がわかりません。(I don't know how to get to the station.)
+この料理の食べ_____を教えてください。(Tell me how to eat this dish.)
+34|easy|method_suffix|sentence_patterns|やすい|にくい|たい|ながら|Stem plus やすい describes an action that is easy to do.
+この大きな字は読み_____です。(These large characters are easy to read.)
+その名前は覚え_____です。(That name is easy to remember.)
+この軽いはさみは使い_____です。(These light scissors are easy to use.)
+この丸いいすは座り_____です。(This round chair is easy to sit on.)
+このぶどうは小さくて食べ_____です。(These grapes are small and easy to eat.)
+
+35|intention|plans_predictions|sentence_patterns|つもり|たら|ながら|ずつ|The plain nonpast verb plus つもり describes an intention.
+夏休みは家で勉強する_____です。(I intend to study at home during summer break.)
+明日は六時に起きる_____です。(I intend to get up at six tomorrow.)
+土曜日に友だちに会う_____です。(I intend to see a friend on Saturday.)
+来年は車を買わない_____です。(I intend not to buy a car next year.)
+今夜は魚を食べる_____です。(I intend to eat fish tonight.)
+35|forecast|plans_predictions|sentence_patterns|でしょう|でした|ではなくて|ています|でしょう expresses a tentative prediction with words such as たぶん.
+たぶん明日は雪_____。(It will probably snow tomorrow.)
+明日は寒い_____。(It will probably be cold tomorrow.)
+たぶん電車はもうすぐ来る_____。(The train will probably arrive soon.)
+日曜日は雨_____。(It will probably rain on Sunday.)
+たぶん次の試験は難しい_____。(The next exam will probably be hard.)
+
+36|examples|samples_distribution|particle|や|か|より|まで|や introduces examples in a partial list, often with など.
+牛乳_____卵などを買いました。
+机_____いすなどを運びます。
+犬_____ねこなどが好きです。
+かばんに本_____手帳などを入れました。
+赤_____青などの色があります。
+36|each|samples_distribution|particle|ずつ|ごろ|しか|より|A quantity plus ずつ distributes that quantity per person, per place, or per turn.
+一人に一枚_____紙を配ります。(Hand out one sheet per person.)
+一日三つ_____漢字を覚えます。(I learn three kanji a day.)
+一人二個_____取ってください。(Please take two each.)
+箱に五つ_____入れてください。(Please put five in each box.)
+毎朝、一ページ_____読みます。(I read one page each morning.)
+
+37|order_item|everyday_patterns|politeness|ください|います|あります|しました|A noun or a quantity before ください makes a polite request for an item.
+水を一杯_____。(A glass of water, please.)
+切符を二枚_____。(Two tickets, please.)
+このパンを三つ_____。(Three of these rolls, please.)
+コーヒーを二つ_____。(Two coffees, please.)
+この切手を五枚_____。(Five of these stamps, please.)
+37|get_attention|everyday_patterns|politeness|すみません|おやすみなさい|さようなら|いただきます|すみません politely gets someone's attention before a request or question.
+_____、駅はどこですか。(Excuse me, where is the station?)
+_____、もう一度言ってください。(Excuse me, please say that again.)
+_____、これはいくらですか。(Excuse me, how much is this?)
+_____、この席は空いていますか。(Excuse me, is this seat free?)
+_____、写真を撮ってもいいですか。(Excuse me, may I take a photo?)

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>N5 Nihongo Master | JLPT N5 Adaptive Grammar</title>
+  <link rel="stylesheet" href="/static/style.css?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main id="auth-view" class="auth-shell">
+    <section class="card auth-card" aria-labelledby="auth-title">
+      <div class="brand">
+        <span class="brand-badge">JLPT N5</span>
+        <span class="brand-title">日本語 Master</span>
+      </div>
+      <h1 id="auth-title">Sign in</h1>
+      <p class="subtitle">Continue your N5 grammar lessons and adaptive practice.</p>
+      <form id="auth-form" class="auth-form">
+        <label id="display-name-field" class="hidden">Display name
+          <input id="display-name" name="display_name" autocomplete="name" maxlength="60" disabled>
+        </label>
+        <label>Username
+          <input id="username" name="username" autocomplete="username" required minlength="3"
+                 maxlength="32" pattern="[a-zA-Z0-9_.\-]+" title="Use letters, numbers, underscores, periods, or hyphens." autocapitalize="off">
+        </label>
+        <label>Password
+          <input id="password" name="password" type="password" autocomplete="current-password"
+                 required minlength="8" maxlength="128">
+        </label>
+        <p id="auth-message" class="auth-message" role="status"></p>
+        <button id="auth-submit" class="btn btn-primary" type="submit" disabled>Sign in</button>
+        <button id="auth-toggle" class="btn btn-secondary" type="button" disabled>Create an account</button>
+      </form>
+      <noscript>Enable JavaScript to sign in and access your lessons.</noscript>
+    </section>
+  </main>
+  <div id="learner-app" class="hidden">
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="brand">
+        <span class="brand-badge">JLPT N5</span>
+        <span class="brand-title">日本語 Master</span>
+      </div>
+      
+      <div class="domain-selector">
+        <button class="domain-pill active" data-domain="grammar">N5 Grammar</button>
+        <button class="domain-pill disabled" title="Coming Soon">N4 Grammar <span class="badge">Soon</span></button>
+        <button class="domain-pill disabled" title="Coming Soon">Kanji <span class="badge">Soon</span></button>
+        <button class="domain-pill disabled" title="Coming Soon">Listening <span class="badge">Soon</span></button>
+      </div>
+
+      <div class="learner-ctrl">
+        <span id="account-name"></span>
+        <button id="sign-out" class="btn btn-secondary" type="button">Sign out</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="subnav">
+    <div class="tab-container">
+      <button class="nav-tab active" data-tab="dashboard">Dashboard</button>
+      <button class="nav-tab" data-tab="learn">📖 Learn Lessons</button>
+      <button class="nav-tab" data-tab="practice">⚡ Practice Chapter</button>
+      <button class="nav-tab" data-tab="profile">📊 Mastery & Profile</button>
+    </div>
+  </nav>
+
+  <main class="main-content">
+    <section id="tab-dashboard" class="tab-pane active">
+      <div class="pane-header">
+        <h2 id="dashboard-greeting">Welcome</h2>
+        <p>Track your N5 grammar progress and decide what to study next.</p>
+      </div>
+      <div class="profile-summary-grid">
+        <div class="stat-card">
+          <span class="stat-num" id="dashboard-lessons">—</span>
+          <span class="stat-desc">Completed Lessons</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num" id="dashboard-attempts">—</span>
+          <span class="stat-desc">Practice Attempts</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num" id="dashboard-accuracy">—</span>
+          <span class="stat-desc">Practice Accuracy</span>
+        </div>
+      </div>
+      <div class="dashboard-grid mt-20">
+        <section class="card">
+          <h3>Continue learning</h3>
+          <p id="dashboard-next" class="subtitle">Loading your syllabus…</p>
+          <button id="dashboard-learn" class="btn btn-primary" type="button">Open lessons</button>
+        </section>
+        <section class="card">
+          <h3>Adaptive practice</h3>
+          <p id="dashboard-focus" class="subtitle">Loading your practice history…</p>
+          <button id="dashboard-practice" class="btn btn-primary" type="button">Open practice</button>
+          <button id="dashboard-profile" class="btn btn-secondary" type="button">View mastery</button>
+        </section>
+      </div>
+      <p id="dashboard-message" class="auth-message" role="status"></p>
+    </section>
+
+    <!-- TAB 1: LEARN -->
+    <section id="tab-learn" class="tab-pane">
+      <div class="pane-header">
+        <h2>Grammar Syllabus & Lessons</h2>
+        <p>Complete prerequisite lessons to unlock new concepts and adaptive practice questions.</p>
+      </div>
+
+      <div class="learn-grid">
+        <div class="lesson-sidebar">
+          <h3>Syllabus Lessons</h3>
+          <ul id="lesson-list" class="lesson-list">
+            <!-- Lessons populated dynamically -->
+          </ul>
+          <p class="syllabus-reference">Grammar references: <a href="https://www.irodori.jpf.go.jp/en/" target="_blank" rel="noopener noreferrer">Irodori</a> and <a href="https://a1.marugotoweb.jp/en/grammar_top.php" target="_blank" rel="noopener noreferrer">Marugoto</a>.</p>
+        </div>
+
+        <div class="lesson-detail-panel" id="lesson-detail-panel">
+          <div class="empty-state" id="lesson-empty-state">
+            <p>Select a lesson from the list to view grammar explanations and examples.</p>
+          </div>
+          
+          <div class="lesson-card hidden" id="lesson-card">
+            <div class="lesson-card-header">
+              <span class="lesson-order-tag" id="lesson-order-tag">Lesson 1</span>
+              <h3 id="lesson-title">Lesson Title</h3>
+              <span id="lesson-status-badge" class="status-badge">Available</span>
+            </div>
+            
+            <div class="lesson-body">
+              <h4>Grammar Concept</h4>
+              <p id="lesson-content"></p>
+              
+              <h4>Example Sentences</h4>
+              <div id="lesson-examples" class="examples-list"></div>
+            </div>
+
+            <div class="lesson-actions">
+              <button id="btn-complete-lesson" class="btn btn-primary">Mark as Completed</button>
+              <div id="lesson-msg" class="msg-alert hidden"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: PRACTICE -->
+    <section id="tab-practice" class="tab-pane">
+      <div class="pane-header">
+        <h2>Adaptive Chapter Practice</h2>
+        <p>Intelligently tailored Japanese grammar questions targeting your error patterns and retention curve.</p>
+      </div>
+
+      <!-- Chapter Setup Screen -->
+      <div id="practice-setup-card" class="card setup-card">
+        <h3>Start Practice Session</h3>
+        <p>Choose your session time budget. The adaptive selector will fetch questions based on your completed lessons and weakness rating.</p>
+        
+        <div class="form-group">
+          <label for="practice-minutes">Time Budget (Minutes: 5 to 10):</label>
+          <div class="range-wrapper">
+            <input type="range" id="practice-minutes" min="5" max="10" value="10" step="1">
+            <span id="minutes-display" class="minutes-display">10 min (600s)</span>
+          </div>
+        </div>
+
+        <button id="btn-start-chapter" class="btn btn-primary btn-large">⚡ Start Adaptive Chapter</button>
+        <div id="practice-error" class="msg-alert msg-error hidden"></div>
+      </div>
+
+      <!-- Practice Session Card -->
+      <div id="practice-session-card" class="card practice-card hidden">
+        <div class="session-topbar">
+          <div class="progress-info">
+            <span id="question-index-badge" class="badge-accent">Question 1 of 6</span>
+            <span id="category-badge" class="badge-cat">Particle</span>
+          </div>
+          <div class="timer-tag" id="session-timer-tag">Adaptive Chapter</div>
+        </div>
+
+        <div class="progress-bar-container">
+          <div id="session-progress-bar" class="progress-bar-fill" style="width: 0%;"></div>
+        </div>
+
+        <div class="prompt-box">
+          <p class="prompt-text" id="question-prompt">Japanese prompt here</p>
+        </div>
+
+        <div id="options-container" class="options-container">
+          <!-- Options buttons rendered here -->
+        </div>
+
+        <!-- Feedback Panel -->
+        <div id="feedback-panel" class="feedback-panel hidden">
+          <div id="feedback-header" class="feedback-header">
+            <span id="feedback-icon" class="feedback-icon">✓</span>
+            <h4 id="feedback-title">Correct!</h4>
+          </div>
+
+          <div class="feedback-details">
+            <div class="feedback-row" id="why-wrong-row">
+              <strong>Error Analysis:</strong>
+              <span id="why-wrong-text"></span>
+            </div>
+            <div class="feedback-row">
+              <strong>Explanation:</strong>
+              <span id="explanation-text"></span>
+            </div>
+          </div>
+
+          <button id="btn-next-question" class="btn btn-primary">Next Question ➔</button>
+        </div>
+      </div>
+
+      <!-- Practice Summary Card -->
+      <div id="practice-summary-card" class="card summary-card hidden">
+        <div class="summary-header">
+          <div class="trophy-icon">🎯</div>
+          <h3>Chapter Completed!</h3>
+          <p>Your session attempts are stored and will update your adaptive rating.</p>
+        </div>
+
+        <div class="summary-stats">
+          <div class="stat-box">
+            <span class="stat-value" id="summary-score">0/0</span>
+            <span class="stat-label">Score</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-value" id="summary-accuracy">0%</span>
+            <span class="stat-label">Accuracy</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-value" id="summary-count">0</span>
+            <span class="stat-label">Questions</span>
+          </div>
+        </div>
+
+        <div class="summary-actions">
+          <button id="btn-practice-again" class="btn btn-primary">Practice Another Chapter</button>
+          <button id="btn-view-profile-from-summary" class="btn btn-secondary">View Profile & Weaknesses</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: PROFILE -->
+    <section id="tab-profile" class="tab-pane">
+      <div class="pane-header">
+        <h2>Learner Adaptive Profile</h2>
+        <p>Glicko-2 ratings, deviation (uncertainty), weakness indices, and error category mastery.</p>
+      </div>
+
+      <div class="profile-summary-grid">
+        <div class="stat-card">
+          <span class="stat-num" id="profile-completed-lessons">—</span>
+          <span class="stat-desc">Completed Lessons</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num" id="profile-total-attempts">0</span>
+          <span class="stat-desc">Total Attempts</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num" id="profile-accuracy">0%</span>
+          <span class="stat-desc">Global Accuracy</span>
+        </div>
+      </div>
+
+      <div class="card mt-20">
+        <h3>Grammar Error Category Mastery</h3>
+        <p class="subtitle">Weakness score combines rating deficit, uncertainty (RD), and error recency.</p>
+        
+        <div id="category-bars-container" class="category-bars-grid">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+  </main>
+  </div>
+
+  <script src="/static/app.js?v=2"></script>
+</body>
+</html>

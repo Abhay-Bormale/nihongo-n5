@@ -1,0 +1,764 @@
+[
+  {
+    "id": "lesson_1_particles_wa_ga",
+    "title": "Lesson 1: Topic and Subject (は & が)",
+    "content": "In Japanese, は (pronounced 'wa') marks the overall topic of the sentence (what we are talking about). が marks the specific grammatical subject, introduces new information, or identifies who/which one.",
+    "examples": [
+      {
+        "japanese": "私は学生です。",
+        "romaji": "Watashi wa gakusei desu.",
+        "english": "As for me, I am a student."
+      },
+      {
+        "japanese": "だれが来ましたか。",
+        "romaji": "Dare ga kimashita ka.",
+        "english": "Who came?"
+      }
+    ],
+    "concept_ids": ["particle_wa_ga"],
+    "order": 1
+  },
+  {
+    "id": "lesson_2_particles_o_ni_he_de",
+    "title": "Lesson 2: Core Particles (を, に, へ, で)",
+    "content": "を marks the direct object of an action. に marks specific time, destination, or target. へ marks direction of movement. で marks location where an action takes place or the means/tool used.",
+    "examples": [
+      {
+        "japanese": "水を飲みます。",
+        "romaji": "Mizu o nomimasu.",
+        "english": "I drink water."
+      },
+      {
+        "japanese": "東京に行きます。",
+        "romaji": "Toukyou ni ikimasu.",
+        "english": "I go to Tokyo."
+      },
+      {
+        "japanese": "図書館で勉強します。",
+        "romaji": "Toshokan de benkyou shimasu.",
+        "english": "I study at the library."
+      }
+    ],
+    "concept_ids": ["particle_o", "particle_ni_he", "particle_de"],
+    "order": 2
+  },
+  {
+    "id": "lesson_3_particles_more",
+    "title": "Lesson 3: Connecting & Modifying Particles (と, も, の, から/まで, ね/よ)",
+    "content": "と connects nouns ('and') or marks mutual action ('with'). も replaces は/を to mean 'also/too'. の indicates possession or modification ('of'). から/まで mean 'from/until'. ね seeks agreement ('right?'), and よ shares new info ('you know!').",
+    "examples": [
+      {
+        "japanese": "パンと卵を食べます。",
+        "romaji": "Pan to tamago o tabemasu.",
+        "english": "I eat bread and eggs."
+      },
+      {
+        "japanese": "これも私の本です。",
+        "romaji": "Kore mo watashi no hon desu.",
+        "english": "This is also my book."
+      }
+    ],
+    "concept_ids": ["particle_to", "particle_mo", "particle_no", "particle_kara_made", "particle_ne_yo"],
+    "order": 3
+  },
+  {
+    "id": "lesson_4_desu_existence",
+    "title": "Lesson 4: Copula and Existence (です, あります, います)",
+    "content": "です links topic to predicate (is/am/are). Negative is ではありません, past is でした. あります expresses existence of inanimate objects, while います expresses animate beings (people/animals).",
+    "examples": [
+      {
+        "japanese": "部屋に本があります。",
+        "romaji": "Heya ni hon ga arimasu.",
+        "english": "There is a book in the room."
+      },
+      {
+        "japanese": "庭に犬がいます。",
+        "romaji": "Niwa ni inu ga imasu.",
+        "english": "There is a dog in the garden."
+      }
+    ],
+    "concept_ids": ["copula_desu_forms", "existence_arimasu_imasu"],
+    "order": 4
+  },
+  {
+    "id": "lesson_5_verb_forms",
+    "title": "Lesson 5: Verb Basics (ます, ません, ました, 辞書形)",
+    "content": "Verbs in polite present/future end in ます (negative ません, past ました, past-negative ませんでした). Dictionary form (辞書形) is the informal/plain present affirmative form.",
+    "examples": [
+      {
+        "japanese": "毎日日本語を勉強します。",
+        "romaji": "Mainichi nihongo o benkyou shimasu.",
+        "english": "I study Japanese every day."
+      },
+      {
+        "japanese": "昨日映画を見ませんでした。",
+        "romaji": "Kinou eiga o mimasendeshita.",
+        "english": "I did not watch a movie yesterday."
+      }
+    ],
+    "concept_ids": ["verb_masu_forms", "verb_dictionary_form"],
+    "order": 5
+  },
+  {
+    "id": "lesson_6_te_form_requests",
+    "title": "Lesson 6: Te-Form & Polite Requests (て形, てください)",
+    "content": "The て-form connects verbs and forms compound structures. Adding ください creates polite requests ('please do...'). Group 1 verbs undergo sound shifts (う/つ/る->って, む/ぶ/ぬ->んで, く->いて, ぐ->いで, す->して).",
+    "examples": [
+      {
+        "japanese": "本を読んでください。",
+        "romaji": "Hon o yonde kudasai.",
+        "english": "Please read the book."
+      },
+      {
+        "japanese": "ここに名前を書いてください。",
+        "romaji": "Koko ni namae o kaite kudasai.",
+        "english": "Please write your name here."
+      }
+    ],
+    "concept_ids": ["verb_te_form", "pattern_te_kudasai"],
+    "order": 6
+  },
+  {
+    "id": "lesson_7_verb_patterns_active",
+    "title": "Lesson 7: Ongoing State & Invitations (ています, ましょう, たいです)",
+    "content": "〜ています expresses continuous actions or resulting states. 〜ましょう expresses 'let us do', and 〜ましょうか is 'shall we?'. 〜たいです expresses the speaker's desire ('I want to do').",
+    "examples": [
+      {
+        "japanese": "今ご飯を食べています。",
+        "romaji": "Ima gohan o tabete imasu.",
+        "english": "I am eating a meal right now."
+      },
+      {
+        "japanese": "一緒に行きましょう。",
+        "romaji": "Issho ni ikimashou.",
+        "english": "Let's go together."
+      }
+    ],
+    "concept_ids": ["pattern_te_imasu", "pattern_mashou_mashouka", "pattern_tai_desu"],
+    "order": 7
+  },
+  {
+    "id": "lesson_8_verb_patterns_complex",
+    "title": "Lesson 8: Rules, Reasoning & Sequence (ないでください, から, ながら, まえに, あとで, ほうがいいです)",
+    "content": "Learn common relational structures: ないでください (please don't), から (because), ながら (while), まえに (before), あとで (after), ほうがいいです (you should / advice).",
+    "examples": [
+      {
+        "japanese": "写真を撮らないでください。",
+        "romaji": "Shashin o toranaide kudasai.",
+        "english": "Please do not take photos."
+      },
+      {
+        "japanese": "寝るまえに歯を磨きます。",
+        "romaji": "Neru mae ni ha o migakimasu.",
+        "english": "I brush my teeth before sleeping."
+      }
+    ],
+    "concept_ids": ["pattern_naide_kudasai", "pattern_kara_reason", "pattern_nagara", "pattern_mae_ni", "pattern_ato_de", "pattern_hou_ga_ii"],
+    "order": 8
+  },
+  {
+    "id": "lesson_9_adjectives",
+    "title": "Lesson 9: Adjective Conjugation (い-adjectives & な-adjectives)",
+    "content": "い-adjectives change 〜い to 〜くない (negative), 〜かった (past), and 〜くなかった (past neg). な-adjectives use です / ではありません / でした / ではありませんでした with noun-modifying な.",
+    "examples": [
+      {
+        "japanese": "昨日は寒くなかったです。",
+        "romaji": "Kinou wa samukunakatta desu.",
+        "english": "Yesterday was not cold."
+      },
+      {
+        "japanese": "この町は静かでした。",
+        "romaji": "Kono machi wa shizuka deshita.",
+        "english": "This town was quiet."
+      }
+    ],
+    "concept_ids": ["i_adj_conjugation", "na_adj_conjugation"],
+    "order": 9
+  },
+  {
+    "id": "lesson_10_comparisons",
+    "title": "Lesson 10: Comparison (AのほうがBより & AとBとどちらが)",
+    "content": "Use [A]のほうが[B]より[Adjective]です to say 'A is more [Adjective] than B'. To ask a comparison, use [A]と[B]とどちらが[Adjective]ですか.",
+    "examples": [
+      {
+        "japanese": "飛行機のほうが新幹線より速いです。",
+        "romaji": "Hikouki no hou ga shinkansen yori hayai desu.",
+        "english": "Airplanes are faster than bullet trains."
+      },
+      {
+        "japanese": "りんごとみかんとどちらが好きですか。",
+        "romaji": "Ringo to mikan to dochira ga suki desu ka.",
+        "english": "Which do you like better, apples or oranges?"
+      }
+    ],
+    "concept_ids": ["comparison_hou_ga_yori", "comparison_dochira"],
+    "order": 10
+  },
+  {
+    "id": "lesson_11_demonstratives",
+    "title": "Lesson 11: Demonstratives for objects and places",
+    "content": "これ・それ・あれ stand alone. この・その・あの must be followed by a noun. ここ・そこ・あそこ indicate places. In a conversation, こ- is near the speaker, そ- near the listener, and あ- away from both. The question forms are どれ・どの・どこ.",
+    "examples": [
+      {
+        "japanese": "このかばんは私のです。",
+        "romaji": "Kono kaban wa watashi no desu.",
+        "english": "This bag is mine."
+      },
+      {
+        "japanese": "トイレはどこですか。",
+        "romaji": "Toire wa doko desu ka.",
+        "english": "Where is the restroom?"
+      }
+    ],
+    "concept_ids": [
+      "demonstratives"
+    ],
+    "order": 11
+  },
+  {
+    "id": "lesson_12_question_words",
+    "title": "Lesson 12: Question words and question particles",
+    "content": "Add か to a polite sentence to ask a question. Use だれ for who, 何 for what, いつ for when, どう for how, and どうして for why. 何 is read なに before を and often なん before です or a counter. 何か means something and, with a negative verb, 何も means nothing.",
+    "examples": [
+      {
+        "japanese": "だれが来ますか。",
+        "romaji": "Dare ga kimasu ka.",
+        "english": "Who is coming?"
+      },
+      {
+        "japanese": "何を買いますか。",
+        "romaji": "Nani o kaimasu ka.",
+        "english": "What will you buy?"
+      }
+    ],
+    "concept_ids": [
+      "question_words"
+    ],
+    "order": 12
+  },
+  {
+    "id": "lesson_13_location_words",
+    "title": "Lesson 13: Locations and relative positions",
+    "content": "Put の between a landmark and a position word such as 上 (above), 下 (below), 前 (in front), 後ろ (behind), 中 (inside), 隣 (next to), or 近く (nearby). In a sentence describing where something exists, mark this place with に.",
+    "examples": [
+      {
+        "japanese": "ねこはいすの下にいます。",
+        "romaji": "Neko wa isu no shita ni imasu.",
+        "english": "The cat is under the chair."
+      },
+      {
+        "japanese": "駅の前に銀行があります。",
+        "romaji": "Eki no mae ni ginkou ga arimasu.",
+        "english": "There is a bank in front of the station."
+      }
+    ],
+    "concept_ids": [
+      "location_words"
+    ],
+    "order": 13
+  },
+  {
+    "id": "lesson_14_time_frequency",
+    "title": "Lesson 14: Time, duration, and frequency",
+    "content": "Use に with a specific clock time and ごろ for an approximate point in time. Relative terms such as 今日 and 毎日 usually take no に. A duration such as 二時間 usually stands without に. Frequency can be expressed with a period plus に, as in 週に二回. いつも, よく, and ときどき increase or decrease how often an action happens; あまり and 全然 commonly pair with negatives at this level.",
+    "examples": [
+      {
+        "japanese": "毎朝七時に起きます。",
+        "romaji": "Maiasa shichi-ji ni okimasu.",
+        "english": "I get up at seven every morning."
+      },
+      {
+        "japanese": "週に二回泳ぎます。",
+        "romaji": "Shuu ni ni-kai oyogimasu.",
+        "english": "I swim twice a week."
+      }
+    ],
+    "concept_ids": [
+      "time_frequency"
+    ],
+    "order": 14
+  },
+  {
+    "id": "lesson_15_quantifiers",
+    "title": "Lesson 15: Numbers, counters, and quantities",
+    "content": "Japanese uses counters after numbers. Use 一人 and 二人 for one and two people, then ～人 for larger counts. Use ～枚 for thin flat objects, ～本 for long objects, ～匹 for small animals, and ～つ for many general objects. Use いくつ for how many general objects and いくら for price. Place the counter after the object and its particle in sentences such as りんごを二つ買います.",
+    "examples": [
+      {
+        "japanese": "切手を三枚買いました。",
+        "romaji": "Kitte o san-mai kaimashita.",
+        "english": "I bought three stamps."
+      },
+      {
+        "japanese": "犬が二匹います。",
+        "romaji": "Inu ga ni-hiki imasu.",
+        "english": "There are two dogs."
+      }
+    ],
+    "concept_ids": [
+      "quantifiers"
+    ],
+    "order": 15
+  },
+  {
+    "id": "lesson_16_choice_preference",
+    "title": "Lesson 16: Likes, choices, and wants",
+    "content": "Use Nが好きです for liking a thing, Nがほしいです when you want a thing, and Nにします when you choose an option. To say you want to do an action, attach たい to a verb stem. 好き is a な-adjective and ほしい is an い-adjective.",
+    "examples": [
+      {
+        "japanese": "妹は音楽が好きです。",
+        "romaji": "Imouto wa ongaku ga suki desu.",
+        "english": "My younger sister likes music."
+      },
+      {
+        "japanese": "私は紅茶にします。",
+        "romaji": "Watashi wa koucha ni shimasu.",
+        "english": "I will have tea."
+      }
+    ],
+    "concept_ids": [
+      "choice_preference"
+    ],
+    "order": 16
+  },
+  {
+    "id": "lesson_17_plain_forms",
+    "title": "Lesson 17: Plain forms and casual speech",
+    "content": "Plain verbs use the dictionary form for nonpast affirmative, ない for nonpast negative, た or だ for past affirmative, and なかった for past negative. Verbs such as 書く become 書かない; 食べる becomes 食べない. The irregular negatives are しない and 来ない (こない). Nouns and な-adjectives use plain forms such as だ, じゃない, だった, and じゃなかった.",
+    "examples": [
+      {
+        "japanese": "昨日は学校に行かなかった。",
+        "romaji": "Kinou wa gakkou ni ikanakatta.",
+        "english": "I did not go to school yesterday."
+      },
+      {
+        "japanese": "きのうは休みだった。",
+        "romaji": "Kinou wa yasumi datta.",
+        "english": "Yesterday was a day off."
+      }
+    ],
+    "concept_ids": [
+      "plain_forms"
+    ],
+    "order": 17
+  },
+  {
+    "id": "lesson_18_ta_form",
+    "title": "Lesson 18: The た-form and past actions",
+    "content": "The plain affirmative past uses the same sound changes as the て-form: replace て with た and で with だ. For example, 買って becomes 買った, 読んで becomes 読んだ, and 行って becomes 行った. する becomes した and 来る becomes 来た (きた).",
+    "examples": [
+      {
+        "japanese": "昨日、本を読んだ。",
+        "romaji": "Kinou, hon o yonda.",
+        "english": "I read a book yesterday."
+      },
+      {
+        "japanese": "今朝、牛乳を買った。",
+        "romaji": "Kesa, gyuunyuu o katta.",
+        "english": "I bought milk this morning."
+      }
+    ],
+    "concept_ids": [
+      "ta_form"
+    ],
+    "order": 18
+  },
+  {
+    "id": "lesson_19_permission_rules",
+    "title": "Lesson 19: Permission and rules",
+    "content": "Use V-てもいいです to give permission and V-てもいいですか to ask for it. V-てはいけません expresses a prohibition. V-なくてもいいです means an action is unnecessary. In V-なければなりません, replace the final い of the negative form with ければ to express an obligation.",
+    "examples": [
+      {
+        "japanese": "ここで写真を撮ってもいいですか。",
+        "romaji": "Koko de shashin o totte mo ii desu ka.",
+        "english": "May I take photos here?"
+      },
+      {
+        "japanese": "ここで走ってはいけません。",
+        "romaji": "Koko de hashitte wa ikemasen.",
+        "english": "You must not run here."
+      }
+    ],
+    "concept_ids": [
+      "permission_rules"
+    ],
+    "order": 19
+  },
+  {
+    "id": "lesson_20_actions_in_order",
+    "title": "Lesson 20: Sequencing actions and listing activities",
+    "content": "A て-form can connect actions in sequence, with the last verb carrying tense. V-てから explicitly means after doing V. V-たり V-たりする lists representative actions using the た-form plus り; other actions may also occur. そして connects one sentence to the following action.",
+    "examples": [
+      {
+        "japanese": "朝ごはんを食べてから、学校へ行きます。",
+        "romaji": "Asagohan o tabete kara, gakkou e ikimasu.",
+        "english": "I go to school after breakfast."
+      },
+      {
+        "japanese": "休みの日は本を読んだり、散歩したりします。",
+        "romaji": "Yasumi no hi wa hon o yondari, sanpo shitari shimasu.",
+        "english": "On days off I do things like read books and take walks."
+      }
+    ],
+    "concept_ids": [
+      "actions_in_order"
+    ],
+    "order": 20
+  },
+  {
+    "id": "lesson_21_invitations_offers",
+    "title": "Lesson 21: Invitations and offers",
+    "content": "Replace ます with ませんか to invite someone, with ましょう to suggest doing something together, or with ましょうか to offer to do something. Context tells whether ましょうか is an offer to help or a suggestion for the group.",
+    "examples": [
+      {
+        "japanese": "いっしょに映画を見ませんか。",
+        "romaji": "Issho ni eiga o mimasen ka.",
+        "english": "Would you like to see a movie together?"
+      },
+      {
+        "japanese": "荷物を持ちましょうか。",
+        "romaji": "Nimotsu o mochimashou ka.",
+        "english": "Shall I carry your luggage?"
+      }
+    ],
+    "concept_ids": [
+      "invitations_offers"
+    ],
+    "order": 21
+  },
+  {
+    "id": "lesson_22_purpose_movement",
+    "title": "Lesson 22: Going somewhere to do something",
+    "content": "For movement with a purpose, put the stem of a verb before に行きます, に来ます, or に帰ります. The movement destination can separately take へ or に. In 本を買いに行く, 買い is the stem of 買います.",
+    "examples": [
+      {
+        "japanese": "本屋へ本を買いに行きます。",
+        "romaji": "Hon'ya e hon o kai ni ikimasu.",
+        "english": "I will go to the bookstore to buy a book."
+      },
+      {
+        "japanese": "友だちがうちへ遊びに来ました。",
+        "romaji": "Tomodachi ga uchi e asobi ni kimashita.",
+        "english": "A friend came over to visit."
+      }
+    ],
+    "concept_ids": [
+      "purpose_movement"
+    ],
+    "order": 22
+  },
+  {
+    "id": "lesson_23_ability_experience",
+    "title": "Lesson 23: Ability and experience with こと",
+    "content": "V dictionary form + ことができます expresses ability or possibility. V-た + ことがあります expresses having done something before. こと turns a preceding action into a noun-like expression; the verb form and ending determine the meaning.",
+    "examples": [
+      {
+        "japanese": "私は日本語で手紙を書くことができます。",
+        "romaji": "Watashi wa Nihongo de tegami o kaku koto ga dekimasu.",
+        "english": "I can write letters in Japanese."
+      },
+      {
+        "japanese": "京都へ行ったことがあります。",
+        "romaji": "Kyouto e itta koto ga arimasu.",
+        "english": "I have been to Kyoto before."
+      }
+    ],
+    "concept_ids": [
+      "ability_experience"
+    ],
+    "order": 23
+  },
+  {
+    "id": "lesson_24_noun_modifiers",
+    "title": "Lesson 24: Describing nouns with clauses",
+    "content": "A modifying clause goes immediately before its noun. A verb takes a plain form: 昨日買った本 means the book I bought yesterday. Use い directly after an い-adjective stem as in 新しい本, な after a な-adjective as in 静かな部屋, and の for ordinary noun-to-noun modification.",
+    "examples": [
+      {
+        "japanese": "これは昨日買った本です。",
+        "romaji": "Kore wa kinou katta hon desu.",
+        "english": "This is the book I bought yesterday."
+      },
+      {
+        "japanese": "駅へ行くバスに乗ります。",
+        "romaji": "Eki e iku basu ni norimasu.",
+        "english": "I will take the bus that goes to the station."
+      }
+    ],
+    "concept_ids": [
+      "noun_modifiers"
+    ],
+    "order": 24
+  },
+  {
+    "id": "lesson_25_time_clauses",
+    "title": "Lesson 25: Time clauses with とき, 前に, and 後で",
+    "content": "Use plain form + とき to mean when; use Nのとき and a な-adjective with な before とき. With movement verbs, dictionary form typically places the main event before arrival, while past form places it afterward. V dictionary form + 前に means before V. V-た + 後で means after V.",
+    "examples": [
+      {
+        "japanese": "寝る前に歯をみがきます。",
+        "romaji": "Neru mae ni ha o migakimasu.",
+        "english": "I brush my teeth before going to bed."
+      },
+      {
+        "japanese": "授業が終わった後で、友だちに会いました。",
+        "romaji": "Jugyou ga owatta ato de, tomodachi ni aimashita.",
+        "english": "I met my friend after class ended."
+      }
+    ],
+    "concept_ids": [
+      "time_clauses"
+    ],
+    "order": 25
+  },
+  {
+    "id": "lesson_26_quoting",
+    "title": "Lesson 26: Quoting speech and expressing thoughts",
+    "content": "Mark quoted content with と before 言う or 思う. Indirect content normally uses plain forms. Preserve だ after a noun or な-adjective in an affirmative nonpast indirect statement. A direct quotation can preserve the speaker's exact words and politeness.",
+    "examples": [
+      {
+        "japanese": "田中さんは明日来ると言いました。",
+        "romaji": "Tanaka-san wa ashita kuru to iimashita.",
+        "english": "Tanaka said they would come tomorrow."
+      },
+      {
+        "japanese": "この町は静かだと思います。",
+        "romaji": "Kono machi wa shizuka da to omoimasu.",
+        "english": "I think this town is quiet."
+      }
+    ],
+    "concept_ids": [
+      "quoting"
+    ],
+    "order": 26
+  },
+  {
+    "id": "lesson_27_giving_receiving",
+    "title": "Lesson 27: Giving and receiving",
+    "content": "With あげる the giver is the subject and the recipient takes に. With もらう the recipient is the subject and the giver takes に or から. くれる is used for someone giving something to the speaker or to someone in the speaker's group.",
+    "examples": [
+      {
+        "japanese": "私は妹に本をあげました。",
+        "romaji": "Watashi wa imouto ni hon o agemashita.",
+        "english": "I gave my younger sister a book."
+      },
+      {
+        "japanese": "友だちが私に花をくれました。",
+        "romaji": "Tomodachi ga watashi ni hana o kuremashita.",
+        "english": "My friend gave me flowers."
+      }
+    ],
+    "concept_ids": [
+      "giving_receiving"
+    ],
+    "order": 27
+  },
+  {
+    "id": "lesson_28_adjective_links",
+    "title": "Lesson 28: Linking descriptions and modifying actions",
+    "content": "To link い-adjectives, change final い to くて. Use で after a noun or な-adjective to link descriptions. To modify an action, use く with い-adjectives and に with な-adjectives. The irregular いい becomes よくて or よく. For a change of state, use くなる or になる.",
+    "examples": [
+      {
+        "japanese": "この部屋は明るくて、広いです。",
+        "romaji": "Kono heya wa akarukute, hiroi desu.",
+        "english": "This room is bright and spacious."
+      },
+      {
+        "japanese": "教室をきれいにしました。",
+        "romaji": "Kyoushitsu o kirei ni shimashita.",
+        "english": "I cleaned up the classroom."
+      }
+    ],
+    "concept_ids": [
+      "adjective_links"
+    ],
+    "order": 28
+  },
+  {
+    "id": "lesson_29_degrees_limits",
+    "title": "Lesson 29: Degree, limits, and superlatives",
+    "content": "Use とても for very and 少し for a little. あまり with a negative means not very or not much. 一番 expresses a superlative within a group, which can be marked with で. だけ means only; しか also limits the amount but requires a negative predicate. 頃 approximates a point in time, while くらい or ぐらい can approximate a quantity.",
+    "examples": [
+      {
+        "japanese": "この店でこのかばんが一番安いです。",
+        "romaji": "Kono mise de kono kaban ga ichiban yasui desu.",
+        "english": "In this shop, this bag is the cheapest."
+      },
+      {
+        "japanese": "水しかありません。",
+        "romaji": "Mizu shika arimasen.",
+        "english": "There is only water."
+      }
+    ],
+    "concept_ids": [
+      "degrees_limits"
+    ],
+    "order": 29
+  },
+  {
+    "id": "lesson_30_connectors",
+    "title": "Lesson 30: Reasons, contrast, and text flow",
+    "content": "Put から after a clause to give the reason for what follows. が and けど can connect contrasting clauses. でも starts a contrasting sentence, それから adds a later action or another point, and それで introduces a result. Choose a connector based on how the sentences relate.",
+    "examples": [
+      {
+        "japanese": "雨が降っていますから、家にいます。",
+        "romaji": "Ame ga futte imasu kara, ie ni imasu.",
+        "english": "I will stay home because it is raining."
+      },
+      {
+        "japanese": "安いです。でも、買いません。",
+        "romaji": "Yasui desu. Demo, kaimasen.",
+        "english": "It is cheap. But I will not buy it."
+      }
+    ],
+    "concept_ids": [
+      "connectors"
+    ],
+    "order": 30
+  },
+  {
+    "id": "lesson_31_frequency_change",
+    "title": "Lesson 31: Already, still, and scheduled actions",
+    "content": "もう + a past verb expresses already. まだ + a negative often means not yet; with an affirmative it can mean still. これから means from now or about to. The polite nonpast can express a future plan when the time is clear, as in 明日行きます.",
+    "examples": [
+      {
+        "japanese": "もう宿題をしました。",
+        "romaji": "Mou shukudai o shimashita.",
+        "english": "I already did my homework."
+      },
+      {
+        "japanese": "田中さんはまだ来ていません。",
+        "romaji": "Tanaka-san wa mada kite imasen.",
+        "english": "Tanaka has not arrived yet."
+      }
+    ],
+    "concept_ids": [
+      "frequency_change"
+    ],
+    "order": 31
+  },
+  {
+    "id": "lesson_32_negative_requests",
+    "title": "Lesson 32: Negative requests, desire, and advice",
+    "content": "Use V-ない + でください to politely ask someone not to do something. Use V-ない + ほうがいい to advise against an action. For positive advice, V-た + ほうがいい is common. The たい form behaves like an い-adjective: たくない, たかった, and たくなかった.",
+    "examples": [
+      {
+        "japanese": "ここに荷物を置かないでください。",
+        "romaji": "Koko ni nimotsu o okanaide kudasai.",
+        "english": "Please do not leave your bags here."
+      },
+      {
+        "japanese": "もう少し休んだほうがいいです。",
+        "romaji": "Mou sukoshi yasunda hou ga ii desu.",
+        "english": "You should rest a little longer."
+      }
+    ],
+    "concept_ids": [
+      "negative_requests"
+    ],
+    "order": 32
+  },
+  {
+    "id": "lesson_33_sentence_composition",
+    "title": "Lesson 33: Sentence composition and particle roles",
+    "content": "Japanese predicates normally come at the end of a clause. Particles identify what the phrases are doing: に can mark time, で the place of an action, and を its direct object. Put a modifying clause immediately before the noun it describes. Japanese allows several natural phrase orders; focus on which phrase belongs to each particle and modifier.",
+    "examples": [
+      {
+        "japanese": "日曜日に公園で写真を撮りました。",
+        "romaji": "Nichiyoubi ni kouen de shashin o torimashita.",
+        "english": "I took photos at the park on Sunday."
+      },
+      {
+        "japanese": "これは駅で買ったおみやげです。",
+        "romaji": "Kore wa eki de katta omiyage desu.",
+        "english": "This is a souvenir I bought at the station."
+      }
+    ],
+    "concept_ids": [
+      "sentence_composition"
+    ],
+    "order": 33
+  },
+  {
+    "id": "lesson_34_method_suffix",
+    "title": "Lesson 34: Methods, ease, and difficulty",
+    "content": "Attach 方 to a verb stem to name a way of doing something. When an object is expressed before a ～方 noun phrase, it usually takes の instead of を. Attach やすい or にくい to a verb stem to say that doing something is easy or difficult.",
+    "examples": [
+      {
+        "japanese": "この漢字の読み方を教えてください。",
+        "romaji": "Kono kanji no yomikata o oshiete kudasai.",
+        "english": "Please tell me how to read this kanji."
+      },
+      {
+        "japanese": "このペンは書きやすいです。",
+        "romaji": "Kono pen wa kakiyasui desu.",
+        "english": "This pen is easy to write with."
+      }
+    ],
+    "concept_ids": [
+      "method_suffix"
+    ],
+    "order": 34
+  },
+  {
+    "id": "lesson_35_plans_predictions",
+    "title": "Lesson 35: Plans, predictions, and agreement",
+    "content": "Use a dictionary form or ない-form before つもりです to describe an intention. Use でしょう to make a tentative prediction after plain verb and い-adjective forms. Nouns and な-adjectives go directly before でしょう without だ. よ adds information or emphasis, while ね commonly invites agreement.",
+    "examples": [
+      {
+        "japanese": "来年、日本へ行くつもりです。",
+        "romaji": "Rainen, Nihon e iku tsumori desu.",
+        "english": "I intend to go to Japan next year."
+      },
+      {
+        "japanese": "明日は雨でしょう。",
+        "romaji": "Ashita wa ame deshou.",
+        "english": "It will probably rain tomorrow."
+      }
+    ],
+    "concept_ids": [
+      "plans_predictions"
+    ],
+    "order": 35
+  },
+  {
+    "id": "lesson_36_samples_distribution",
+    "title": "Lesson 36: Examples, alternatives, and distribution",
+    "content": "Use AやB to give a partial list, with optional など to mean and so on. AとB lists the items together. Use AかB to express alternatives, and ずつ after a quantity to mean each or at a time. も can mark an additional person or item, or emphasize a surprisingly large quantity.",
+    "examples": [
+      {
+        "japanese": "つくえの上に本やノートがあります。",
+        "romaji": "Tsukue no ue ni hon ya nooto ga arimasu.",
+        "english": "There are things like books and notebooks on the desk."
+      },
+      {
+        "japanese": "一人に二枚ずつ配ります。",
+        "romaji": "Hitori ni ni-mai zutsu kubarimasu.",
+        "english": "I will hand out two sheets per person."
+      }
+    ],
+    "concept_ids": [
+      "samples_distribution"
+    ],
+    "order": 36
+  },
+  {
+    "id": "lesson_37_everyday_patterns",
+    "title": "Lesson 37: Requests with nouns and polite expressions",
+    "content": "Use Nをください or N、お願いします to ask for an item or service. Use すみません to get someone's attention or apologize. Use どうぞ to offer an item or invite someone to proceed. Use もう一度 with a request to ask for something again.",
+    "examples": [
+      {
+        "japanese": "すみません、水をください。",
+        "romaji": "Sumimasen, mizu o kudasai.",
+        "english": "Excuse me, may I have some water?"
+      },
+      {
+        "japanese": "もう一度言ってください。",
+        "romaji": "Mou ichido itte kudasai.",
+        "english": "Please say that once more."
+      }
+    ],
+    "concept_ids": [
+      "everyday_patterns"
+    ],
+    "order": 37
+  }
+]

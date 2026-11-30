@@ -1,0 +1,585 @@
+[
+  {
+    "id": "particle_wa_ga",
+    "name": "は / が (Topic vs Subject)",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [],
+    "error_categories": ["particle"]
+  },
+  {
+    "id": "particle_o",
+    "name": "を (Direct Object)",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [],
+    "error_categories": ["particle"]
+  },
+  {
+    "id": "particle_ni_he",
+    "name": "に / へ (Target / Direction / Time)",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [],
+    "error_categories": ["particle"]
+  },
+  {
+    "id": "particle_de",
+    "name": "で (Location of Action / Means)",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [],
+    "error_categories": ["particle"]
+  },
+  {
+    "id": "particle_to",
+    "name": "と (And / Together with)",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [],
+    "error_categories": ["particle"]
+  },
+  {
+    "id": "particle_mo",
+    "name": "も (Also / Too)",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": ["particle_wa_ga"],
+    "error_categories": ["particle"]
+  },
+  {
+    "id": "particle_no",
+    "name": "の (Possessive / Modifier)",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [],
+    "error_categories": ["particle"]
+  },
+  {
+    "id": "particle_kara_made",
+    "name": "から / まで (From / Until)",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": ["particle_ni_he"],
+    "error_categories": ["particle"]
+  },
+  {
+    "id": "particle_ne_yo",
+    "name": "ね / よ (Sentence-ending Particles)",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [],
+    "error_categories": ["particle", "politeness"]
+  },
+  {
+    "id": "copula_desu_forms",
+    "name": "～は～です / ではありません / でした",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": ["particle_wa_ga"],
+    "error_categories": ["verb_conjugation", "politeness"]
+  },
+  {
+    "id": "existence_arimasu_imasu",
+    "name": "にあります / います (Existence)",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": ["particle_ni_he", "particle_wa_ga"],
+    "error_categories": ["verb_conjugation", "particle"]
+  },
+  {
+    "id": "verb_masu_forms",
+    "name": "ます / ません / ました / ませんでした",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": ["particle_o"],
+    "error_categories": ["verb_conjugation", "politeness"]
+  },
+  {
+    "id": "verb_dictionary_form",
+    "name": "辞書形 (Dictionary Form)",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": ["verb_masu_forms"],
+    "error_categories": ["verb_conjugation"]
+  },
+  {
+    "id": "verb_te_form",
+    "name": "て形 (Te-Form Conjugation)",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": ["verb_masu_forms"],
+    "error_categories": ["verb_conjugation"]
+  },
+  {
+    "id": "pattern_te_kudasai",
+    "name": "てください (Please do)",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": ["verb_te_form"],
+    "error_categories": ["verb_conjugation", "politeness"]
+  },
+  {
+    "id": "pattern_te_imasu",
+    "name": "ています (Continuous / State)",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": ["verb_te_form"],
+    "error_categories": ["verb_conjugation"]
+  },
+  {
+    "id": "pattern_mashou_mashouka",
+    "name": "ましょう / ましょうか (Let's / Shall we?)",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": ["verb_masu_forms"],
+    "error_categories": ["verb_conjugation", "politeness"]
+  },
+  {
+    "id": "pattern_tai_desu",
+    "name": "たいです (Want to do)",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": ["verb_masu_forms"],
+    "error_categories": ["verb_conjugation"]
+  },
+  {
+    "id": "pattern_naide_kudasai",
+    "name": "ないでください (Please do not)",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": ["verb_dictionary_form"],
+    "error_categories": ["verb_conjugation", "politeness"]
+  },
+  {
+    "id": "pattern_kara_reason",
+    "name": "から (Because / Reason)",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": ["copula_desu_forms"],
+    "error_categories": ["particle", "word_order"]
+  },
+  {
+    "id": "pattern_nagara",
+    "name": "ながら (While doing)",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": ["verb_masu_forms"],
+    "error_categories": ["verb_conjugation", "word_order"]
+  },
+  {
+    "id": "pattern_mae_ni",
+    "name": "まえに (Before doing)",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": ["verb_dictionary_form"],
+    "error_categories": ["word_order", "verb_conjugation"]
+  },
+  {
+    "id": "pattern_ato_de",
+    "name": "あとで (After doing)",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": ["verb_te_form"],
+    "error_categories": ["word_order", "verb_conjugation"]
+  },
+  {
+    "id": "pattern_hou_ga_ii",
+    "name": "ほうがいいです (Had better / Advice)",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": ["verb_te_form"],
+    "error_categories": ["verb_conjugation", "politeness"]
+  },
+  {
+    "id": "i_adj_conjugation",
+    "name": "い-adjective (Negative, Past, Past Negative)",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": ["copula_desu_forms"],
+    "error_categories": ["verb_conjugation", "vocabulary"]
+  },
+  {
+    "id": "na_adj_conjugation",
+    "name": "な-adjective (Negative, Past)",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": ["copula_desu_forms"],
+    "error_categories": ["verb_conjugation", "vocabulary"]
+  },
+  {
+    "id": "comparison_hou_ga_yori",
+    "name": "AのほうがBより (A is more than B)",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": ["particle_no"],
+    "error_categories": ["word_order", "particle"]
+  },
+  {
+    "id": "comparison_dochira",
+    "name": "AとBとどちらが (Which between A and B)",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": ["particle_to", "particle_wa_ga"],
+    "error_categories": ["word_order", "particle"]
+  },
+  {
+    "id": "demonstratives",
+    "name": "Demonstratives for objects and places",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [
+      "copula_desu_forms"
+    ],
+    "error_categories": [
+      "word_order"
+    ]
+  },
+  {
+    "id": "question_words",
+    "name": "Question words and question particles",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [
+      "copula_desu_forms",
+      "particle_wa_ga"
+    ],
+    "error_categories": [
+      "word_order"
+    ]
+  },
+  {
+    "id": "location_words",
+    "name": "Locations and relative positions",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [
+      "existence_arimasu_imasu",
+      "particle_no"
+    ],
+    "error_categories": [
+      "particle"
+    ]
+  },
+  {
+    "id": "time_frequency",
+    "name": "Time, duration, and frequency",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [
+      "particle_ni_he",
+      "particle_kara_made",
+      "verb_masu_forms"
+    ],
+    "error_categories": [
+      "particle"
+    ]
+  },
+  {
+    "id": "quantifiers",
+    "name": "Numbers, counters, and quantities",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [
+      "copula_desu_forms",
+      "verb_masu_forms"
+    ],
+    "error_categories": [
+      "quantities"
+    ]
+  },
+  {
+    "id": "choice_preference",
+    "name": "Likes, choices, and wants",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [
+      "particle_wa_ga",
+      "na_adj_conjugation"
+    ],
+    "error_categories": [
+      "sentence_patterns"
+    ]
+  },
+  {
+    "id": "plain_forms",
+    "name": "Plain forms and casual speech",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [
+      "verb_dictionary_form",
+      "copula_desu_forms"
+    ],
+    "error_categories": [
+      "verb_conjugation"
+    ]
+  },
+  {
+    "id": "ta_form",
+    "name": "The た-form and past actions",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [
+      "verb_te_form"
+    ],
+    "error_categories": [
+      "verb_conjugation"
+    ]
+  },
+  {
+    "id": "permission_rules",
+    "name": "Permission and rules",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [
+      "verb_te_form",
+      "verb_masu_forms"
+    ],
+    "error_categories": [
+      "sentence_patterns"
+    ]
+  },
+  {
+    "id": "actions_in_order",
+    "name": "Sequencing actions and listing activities",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [
+      "verb_te_form",
+      "verb_dictionary_form",
+      "ta_form"
+    ],
+    "error_categories": [
+      "sentence_patterns"
+    ]
+  },
+  {
+    "id": "invitations_offers",
+    "name": "Invitations and offers",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [
+      "verb_masu_forms"
+    ],
+    "error_categories": [
+      "politeness"
+    ]
+  },
+  {
+    "id": "purpose_movement",
+    "name": "Going somewhere to do something",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [
+      "verb_masu_forms",
+      "particle_ni_he"
+    ],
+    "error_categories": [
+      "sentence_patterns"
+    ]
+  },
+  {
+    "id": "ability_experience",
+    "name": "Ability and experience with こと",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [
+      "verb_dictionary_form",
+      "ta_form"
+    ],
+    "error_categories": [
+      "sentence_patterns"
+    ]
+  },
+  {
+    "id": "noun_modifiers",
+    "name": "Describing nouns with clauses",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [
+      "verb_dictionary_form",
+      "ta_form",
+      "na_adj_conjugation"
+    ],
+    "error_categories": [
+      "word_order"
+    ]
+  },
+  {
+    "id": "time_clauses",
+    "name": "Time clauses with とき, 前に, and 後で",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [
+      "verb_dictionary_form",
+      "ta_form"
+    ],
+    "error_categories": [
+      "sentence_patterns"
+    ]
+  },
+  {
+    "id": "quoting",
+    "name": "Quoting speech and expressing thoughts",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [
+      "verb_dictionary_form",
+      "ta_form",
+      "copula_desu_forms"
+    ],
+    "error_categories": [
+      "sentence_patterns"
+    ]
+  },
+  {
+    "id": "giving_receiving",
+    "name": "Giving and receiving",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [
+      "particle_ni_he",
+      "particle_o"
+    ],
+    "error_categories": [
+      "word_order"
+    ]
+  },
+  {
+    "id": "adjective_links",
+    "name": "Linking descriptions and modifying actions",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [
+      "i_adj_conjugation",
+      "na_adj_conjugation"
+    ],
+    "error_categories": [
+      "adjective_conjugation"
+    ]
+  },
+  {
+    "id": "degrees_limits",
+    "name": "Degree, limits, and superlatives",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [
+      "comparison_hou_ga_yori",
+      "i_adj_conjugation"
+    ],
+    "error_categories": [
+      "quantities"
+    ]
+  },
+  {
+    "id": "connectors",
+    "name": "Reasons, contrast, and text flow",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [
+      "pattern_kara_reason",
+      "verb_masu_forms"
+    ],
+    "error_categories": [
+      "sentence_patterns"
+    ]
+  },
+  {
+    "id": "frequency_change",
+    "name": "Already, still, and scheduled actions",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [
+      "verb_masu_forms",
+      "pattern_te_imasu"
+    ],
+    "error_categories": [
+      "sentence_patterns"
+    ]
+  },
+  {
+    "id": "negative_requests",
+    "name": "Negative requests, desire, and advice",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [
+      "plain_forms",
+      "verb_te_form",
+      "pattern_tai_desu"
+    ],
+    "error_categories": [
+      "politeness"
+    ]
+  },
+  {
+    "id": "sentence_composition",
+    "name": "Sentence composition and particle roles",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [
+      "particle_o",
+      "particle_de",
+      "particle_ni_he",
+      "verb_masu_forms",
+      "noun_modifiers"
+    ],
+    "error_categories": [
+      "word_order"
+    ]
+  },
+  {
+    "id": "method_suffix",
+    "name": "Methods, ease, and difficulty",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [
+      "verb_masu_forms",
+      "na_adj_conjugation"
+    ],
+    "error_categories": [
+      "sentence_patterns"
+    ]
+  },
+  {
+    "id": "plans_predictions",
+    "name": "Plans, predictions, and agreement",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [
+      "verb_dictionary_form",
+      "plain_forms",
+      "copula_desu_forms"
+    ],
+    "error_categories": [
+      "sentence_patterns"
+    ]
+  },
+  {
+    "id": "samples_distribution",
+    "name": "Examples, alternatives, and distribution",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [
+      "particle_to",
+      "particle_mo",
+      "quantifiers"
+    ],
+    "error_categories": [
+      "particle"
+    ]
+  },
+  {
+    "id": "everyday_patterns",
+    "name": "Requests with nouns and polite expressions",
+    "domain": "grammar",
+    "jlpt_level": 5,
+    "prerequisites": [
+      "copula_desu_forms",
+      "verb_te_form",
+      "particle_no"
+    ],
+    "error_categories": [
+      "politeness"
+    ]
+  }
+]
